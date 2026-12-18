@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Live",
+      "title": "Angelus TV live",
+      "url": "https://video.angelustv.ro/hls/angelustv.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

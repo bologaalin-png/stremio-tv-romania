@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:angelus-tv",
+    "type": "tv",
+    "name": "Angelus TV",
+    "description": "Angelus TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:angelus-tv"
+    },
+    "poster": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512",
+    "background": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512"
+  }
+}

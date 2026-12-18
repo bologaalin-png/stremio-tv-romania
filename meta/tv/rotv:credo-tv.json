@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:credo-tv",
+    "type": "tv",
+    "name": "Credo TV",
+    "description": "Credo TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:credo-tv"
+    },
+    "poster": "https://i.imgur.com/RD4TgcM.png",
+    "background": "https://i.imgur.com/RD4TgcM.png",
+    "logo": "https://i.imgur.com/RD4TgcM.png"
+  }
+}

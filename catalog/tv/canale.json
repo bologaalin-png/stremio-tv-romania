@@ -283,6 +283,32 @@
       },
       "poster": "https://i.imgur.com/C5dIgsc.png",
       "logo": "https://i.imgur.com/C5dIgsc.png"
+    },
+    {
+      "id": "rotv:angelus-tv",
+      "type": "tv",
+      "name": "Angelus TV",
+      "description": "Angelus TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:angelus-tv"
+      },
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512"
+    },
+    {
+      "id": "rotv:credo-tv",
+      "type": "tv",
+      "name": "Credo TV",
+      "description": "Credo TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:credo-tv"
+      },
+      "poster": "https://i.imgur.com/RD4TgcM.png",
+      "logo": "https://i.imgur.com/RD4TgcM.png"
     }
   ]
 }
