@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:misa-tv",
+    "type": "tv",
+    "name": "MISA TV",
+    "description": "MISA TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:misa-tv"
+    },
+    "poster": "https://i.imgur.com/2RxQNm6.png",
+    "background": "https://i.imgur.com/2RxQNm6.png",
+    "logo": "https://i.imgur.com/2RxQNm6.png"
+  }
+}

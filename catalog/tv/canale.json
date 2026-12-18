@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "rotv:a7tv",
+      "type": "tv",
+      "name": "A7TV",
+      "description": "A7TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:a7tv"
+      },
+      "poster": "https://i.imgur.com/RmFg8BN.png",
+      "logo": "https://i.imgur.com/RmFg8BN.png"
+    },
+    {
       "id": "rotv:agro-tv",
       "type": "tv",
       "name": "Agro TV",
@@ -38,6 +51,19 @@
       },
       "poster": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512"
+    },
+    {
+      "id": "rotv:as-tv",
+      "type": "tv",
+      "name": "AS TV",
+      "description": "AS TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:as-tv"
+      },
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320"
     },
     {
       "id": "rotv:atomic-tv",
@@ -105,6 +131,19 @@
       "posterShape": "landscape"
     },
     {
+      "id": "rotv:job-tv",
+      "type": "tv",
+      "name": "JOB TV",
+      "description": "JOB TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:job-tv"
+      },
+      "poster": "https://i.imgur.com/UzcZNe3.png",
+      "logo": "https://i.imgur.com/UzcZNe3.png"
+    },
+    {
       "id": "rotv:kiss-tv",
       "type": "tv",
       "name": "Kiss TV",
@@ -142,6 +181,19 @@
       },
       "poster": "https://i.imgur.com/9izrr4d.png",
       "logo": "https://i.imgur.com/9izrr4d.png"
+    },
+    {
+      "id": "rotv:misa-tv",
+      "type": "tv",
+      "name": "MISA TV",
+      "description": "MISA TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:misa-tv"
+      },
+      "poster": "https://i.imgur.com/2RxQNm6.png",
+      "logo": "https://i.imgur.com/2RxQNm6.png"
     },
     {
       "id": "rotv:rock-tv",

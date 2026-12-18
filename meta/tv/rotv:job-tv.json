@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:job-tv",
+    "type": "tv",
+    "name": "JOB TV",
+    "description": "JOB TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:job-tv"
+    },
+    "poster": "https://i.imgur.com/UzcZNe3.png",
+    "background": "https://i.imgur.com/UzcZNe3.png",
+    "logo": "https://i.imgur.com/UzcZNe3.png"
+  }
+}

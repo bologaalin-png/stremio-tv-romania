@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:a7tv",
+    "type": "tv",
+    "name": "A7TV",
+    "description": "A7TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:a7tv"
+    },
+    "poster": "https://i.imgur.com/RmFg8BN.png",
+    "background": "https://i.imgur.com/RmFg8BN.png",
+    "logo": "https://i.imgur.com/RmFg8BN.png"
+  }
+}
