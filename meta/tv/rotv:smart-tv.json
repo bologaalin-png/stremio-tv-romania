@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:smart-tv",
+    "type": "tv",
+    "name": "Smart TV",
+    "description": "Smart TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:smart-tv"
+    },
+    "poster": "https://i.imgur.com/3QUH7WS.png",
+    "background": "https://i.imgur.com/3QUH7WS.png",
+    "logo": "https://i.imgur.com/3QUH7WS.png"
+  }
+}

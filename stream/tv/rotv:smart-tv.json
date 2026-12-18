@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Live",
+      "title": "Smart TV live",
+      "url": "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}
