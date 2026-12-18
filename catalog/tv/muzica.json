@@ -51,6 +51,19 @@
       "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
       "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:rock-tv",
+      "type": "tv",
+      "name": "Rock TV",
+      "description": "Rock TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:rock-tv"
+      },
+      "poster": "https://i.imgur.com/VB88A5V.png",
+      "logo": "https://i.imgur.com/VB88A5V.png"
     }
   ]
 }

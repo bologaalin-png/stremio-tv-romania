@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:sens-tv",
+    "type": "tv",
+    "name": "Sens TV",
+    "description": "Sens TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:sens-tv"
+    },
+    "poster": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523",
+    "background": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523"
+  }
+}

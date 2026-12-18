@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:tele7abc",
+    "type": "tv",
+    "name": "Tele7ABC",
+    "description": "Tele7ABC live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:tele7abc"
+    },
+    "poster": "https://i.imgur.com/CheqyWH.png",
+    "background": "https://i.imgur.com/CheqyWH.png",
+    "logo": "https://i.imgur.com/CheqyWH.png"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:zece-tv",
+    "type": "tv",
+    "name": "Zece TV",
+    "description": "Zece TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:zece-tv"
+    },
+    "poster": "https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp",
+    "background": "https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp",
+    "logo": "https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp"
+  }
+}

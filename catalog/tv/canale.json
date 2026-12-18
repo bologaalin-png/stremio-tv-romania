@@ -309,6 +309,58 @@
       },
       "poster": "https://i.imgur.com/RD4TgcM.png",
       "logo": "https://i.imgur.com/RD4TgcM.png"
+    },
+    {
+      "id": "rotv:rock-tv",
+      "type": "tv",
+      "name": "Rock TV",
+      "description": "Rock TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:rock-tv"
+      },
+      "poster": "https://i.imgur.com/VB88A5V.png",
+      "logo": "https://i.imgur.com/VB88A5V.png"
+    },
+    {
+      "id": "rotv:sens-tv",
+      "type": "tv",
+      "name": "Sens TV",
+      "description": "Sens TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:sens-tv"
+      },
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523"
+    },
+    {
+      "id": "rotv:tele7abc",
+      "type": "tv",
+      "name": "Tele7ABC",
+      "description": "Tele7ABC live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tele7abc"
+      },
+      "poster": "https://i.imgur.com/CheqyWH.png",
+      "logo": "https://i.imgur.com/CheqyWH.png"
+    },
+    {
+      "id": "rotv:zece-tv",
+      "type": "tv",
+      "name": "Zece TV",
+      "description": "Zece TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:zece-tv"
+      },
+      "poster": "https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp",
+      "logo": "https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp"
     }
   ]
 }
