@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "TVR+ Oficial",
-      "title": "Deschide TVR International live pe TVR+",
-      "externalUrl": "https://tvrplus.ro/live/tvri"
+      "name": "TVR Live",
+      "title": "TVR International live",
+      "url": "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8"
     }
   ]
 }

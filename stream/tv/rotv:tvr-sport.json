@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "TVR+ Oficial",
-      "title": "Deschide TVR Sport live pe TVR+",
-      "externalUrl": "https://tvrplus.ro/live/tvrsport"
+      "name": "TVR Live",
+      "title": "TVR Sport live",
+      "url": "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8"
     }
   ]
 }

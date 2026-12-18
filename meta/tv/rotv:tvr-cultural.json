@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "rotv:tvr-cultural",
+    "type": "tv",
+    "name": "TVR Cultural",
+    "description": "TVR Cultural live",
+    "behaviorHints": {
+      "isLive": true
+    }
+  }
+}

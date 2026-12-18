@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "TVR+ Oficial",
-      "title": "Deschide TVR Info live pe TVR+",
-      "externalUrl": "https://tvrplus.ro/live/tvrinfo"
+      "name": "TVR Live",
+      "title": "TVR Info live",
+      "url": "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8"
     }
   ]
 }

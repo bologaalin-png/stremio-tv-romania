@@ -3,7 +3,7 @@
     "id": "rotv:tvri",
     "type": "tv",
     "name": "TVR International",
-    "description": "TVR International live pe TVR+",
+    "description": "TVR International live",
     "behaviorHints": {
       "isLive": true
     }

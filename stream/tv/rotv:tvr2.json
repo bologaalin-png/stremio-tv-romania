@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "TVR+ Oficial",
-      "title": "Deschide TVR 2 live pe TVR+",
-      "externalUrl": "https://tvrplus.ro/live/tvr2"
+      "name": "TVR Live",
+      "title": "TVR 2 live",
+      "url": "https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8"
     }
   ]
 }

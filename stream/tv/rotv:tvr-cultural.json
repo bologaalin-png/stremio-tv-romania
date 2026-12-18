@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "TVR Live",
+      "title": "TVR Cultural live",
+      "url": "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8"
+    }
+  ]
+}

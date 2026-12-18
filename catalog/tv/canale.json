@@ -4,7 +4,7 @@
       "id": "rotv:tvr1",
       "type": "tv",
       "name": "TVR 1",
-      "description": "TVR 1 live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "description": "TVR 1 live",
       "behaviorHints": {
         "isLive": true
       }
@@ -13,7 +13,7 @@
       "id": "rotv:tvr2",
       "type": "tv",
       "name": "TVR 2",
-      "description": "TVR 2 live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "description": "TVR 2 live",
       "behaviorHints": {
         "isLive": true
       }
@@ -22,7 +22,7 @@
       "id": "rotv:tvr3",
       "type": "tv",
       "name": "TVR 3",
-      "description": "TVR 3 live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "description": "TVR 3 live",
       "behaviorHints": {
         "isLive": true
       }
@@ -31,7 +31,7 @@
       "id": "rotv:tvr-info",
       "type": "tv",
       "name": "TVR Info",
-      "description": "TVR Info live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "description": "TVR Info live",
       "behaviorHints": {
         "isLive": true
       }
@@ -40,7 +40,7 @@
       "id": "rotv:tvr-sport",
       "type": "tv",
       "name": "TVR Sport",
-      "description": "TVR Sport live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "description": "TVR Sport live",
       "behaviorHints": {
         "isLive": true
       }
@@ -49,7 +49,7 @@
       "id": "rotv:tvri",
       "type": "tv",
       "name": "TVR International",
-      "description": "TVR International live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "description": "TVR International live",
       "behaviorHints": {
         "isLive": true
       }
@@ -58,7 +58,25 @@
       "id": "rotv:tvr-cluj",
       "type": "tv",
       "name": "TVR Cluj",
-      "description": "TVR Cluj live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "description": "TVR Cluj live",
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "id": "rotv:tvr-cultural",
+      "type": "tv",
+      "name": "TVR Cultural",
+      "description": "TVR Cultural live",
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "id": "rotv:tvr-folclor",
+      "type": "tv",
+      "name": "TVR Folclor",
+      "description": "TVR Folclor live",
       "behaviorHints": {
         "isLive": true
       }

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "TVR+ Oficial",
-      "title": "Deschide TVR Cluj live pe TVR+",
-      "externalUrl": "https://tvrplus.ro/live/tvrcluj"
+      "name": "TVR Live",
+      "title": "TVR Cluj live",
+      "url": "https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8"
     }
   ]
 }

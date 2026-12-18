@@ -3,7 +3,7 @@
     "id": "rotv:tvr-info",
     "type": "tv",
     "name": "TVR Info",
-    "description": "TVR Info live pe TVR+",
+    "description": "TVR Info live",
     "behaviorHints": {
       "isLive": true
     }

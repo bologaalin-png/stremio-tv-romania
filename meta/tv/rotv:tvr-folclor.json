@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "rotv:tvr-folclor",
+    "type": "tv",
+    "name": "TVR Folclor",
+    "description": "TVR Folclor live",
+    "behaviorHints": {
+      "isLive": true
+    }
+  }
+}
