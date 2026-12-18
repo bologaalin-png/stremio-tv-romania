@@ -7,6 +7,10 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvr-cluj"
-    }
+    },
+    "poster": "https://i.imgur.com/RkDra93.png",
+    "background": "https://i.imgur.com/RkDra93.png",
+    "logo": "https://i.imgur.com/RkDra93.png",
+    "posterShape": "landscape"
   }
 }

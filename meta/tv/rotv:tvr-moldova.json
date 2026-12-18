@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "rotv:tvr-moldova",
+    "type": "tv",
+    "name": "TVR Moldova",
+    "description": "TVR Moldova live",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:tvr-moldova"
+    },
+    "posterShape": "landscape"
+  }
+}

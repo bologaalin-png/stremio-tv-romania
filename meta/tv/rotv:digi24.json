@@ -7,6 +7,10 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:digi24"
-    }
+    },
+    "poster": "https://i.imgur.com/qmRnD0M.png",
+    "background": "https://i.imgur.com/qmRnD0M.png",
+    "logo": "https://i.imgur.com/qmRnD0M.png",
+    "posterShape": "landscape"
   }
 }

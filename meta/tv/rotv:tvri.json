@@ -7,6 +7,10 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvri"
-    }
+    },
+    "poster": "https://i.imgur.com/w28wcHs.png",
+    "background": "https://i.imgur.com/w28wcHs.png",
+    "logo": "https://i.imgur.com/w28wcHs.png",
+    "posterShape": "landscape"
   }
 }

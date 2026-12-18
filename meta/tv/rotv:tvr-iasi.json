@@ -7,6 +7,10 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvr-iasi"
-    }
+    },
+    "poster": "https://i.imgur.com/Kxkihds.png",
+    "background": "https://i.imgur.com/Kxkihds.png",
+    "logo": "https://i.imgur.com/Kxkihds.png",
+    "posterShape": "landscape"
   }
 }

@@ -7,6 +7,10 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvr-cultural"
-    }
+    },
+    "poster": "https://i.imgur.com/U9i70C9.png",
+    "background": "https://i.imgur.com/U9i70C9.png",
+    "logo": "https://i.imgur.com/U9i70C9.png",
+    "posterShape": "landscape"
   }
 }

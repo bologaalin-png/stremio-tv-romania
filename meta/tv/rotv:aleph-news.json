@@ -7,6 +7,10 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:aleph-news"
-    }
+    },
+    "poster": "https://i.imgur.com/qPRQZMI.png",
+    "background": "https://i.imgur.com/qPRQZMI.png",
+    "logo": "https://i.imgur.com/qPRQZMI.png",
+    "posterShape": "landscape"
   }
 }

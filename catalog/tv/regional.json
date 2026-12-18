@@ -64,6 +64,17 @@
       "poster": "https://i.imgur.com/0x6Edei.png",
       "logo": "https://i.imgur.com/0x6Edei.png",
       "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-moldova",
+      "type": "tv",
+      "name": "TVR Moldova",
+      "description": "TVR Moldova live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-moldova"
+      }
     }
   ]
 }

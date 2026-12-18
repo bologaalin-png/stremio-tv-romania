@@ -7,6 +7,10 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvr-craiova"
-    }
+    },
+    "poster": "https://i.imgur.com/vxWbQiy.png",
+    "background": "https://i.imgur.com/vxWbQiy.png",
+    "logo": "https://i.imgur.com/vxWbQiy.png",
+    "posterShape": "landscape"
   }
 }

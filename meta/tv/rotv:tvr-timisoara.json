@@ -7,6 +7,10 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvr-timisoara"
-    }
+    },
+    "poster": "https://i.imgur.com/0x6Edei.png",
+    "background": "https://i.imgur.com/0x6Edei.png",
+    "logo": "https://i.imgur.com/0x6Edei.png",
+    "posterShape": "landscape"
   }
 }
