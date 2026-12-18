@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "rotv:digi24",
+    "type": "tv",
+    "name": "Digi 24",
+    "description": "Digi 24 live",
+    "behaviorHints": {
+      "isLive": true
+    },
+    "videos": [
+      {
+        "id": "rotv:digi24",
+        "title": "Digi 24 live",
+        "streams": [
+          {
+            "name": "Live",
+            "title": "Digi 24 live",
+            "url": "https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8",
+            "behaviorHints": {
+              "notWebReady": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

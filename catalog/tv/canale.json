@@ -80,6 +80,24 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "id": "rotv:digi24",
+      "type": "tv",
+      "name": "Digi 24",
+      "description": "Digi 24 live",
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "id": "rotv:aleph-news",
+      "type": "tv",
+      "name": "Aleph News",
+      "description": "Aleph News live",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }
