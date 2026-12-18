@@ -1,12 +1,14 @@
 # TV România Oficial — addon Stremio
 
-Canale TVR gratuite și legale, deschise prin paginile oficiale TVR+ (unele pot cere cont gratuit TVR+).
+Canale TV românești gratuite, din surse oficiale ale radiodifuzorilor.
 
 ## Instalare
-Addonul trebuie găzduit pe un server public (HTTPS) sau rulat local. După găzduire, în Stremio: Addons -> Install from URL -> adresa către manifest.json.
+În Stremio → Addons → Install from URL:
+`https://raw.githubusercontent.com/bologaalin-png/stremio-tv-romania/main/manifest.json`
 
-Local, pentru test: rulează un server static în acest folder, de exemplu:
-  python3 -m http.server 7000
-apoi instalează http://localhost:7000/manifest.json (doar pe același dispozitiv).
+## Canale (20)
+TVR 1, TVR 2, TVR 3, TVR Info, TVR Sport, TVR International, TVR Cultural,
+TVR Folclor, TVR Cluj, TVR Craiova, TVR Iași, TVR Târgu Mureș, TVR Timișoara,
+TVR Moldova, Digi 24, Aleph News, Agro TV, Atomic TV, Kiss TV, Magic TV.
 
-Notă: streamurile se deschid ca pagină externă TVR+, pentru că TVR nu oferă fluxuri directe libere pentru playerul Stremio.
+Cataloage: Toate canalele, Știri, Sport, Regional, Muzică.
