@@ -6,6 +6,22 @@
     "description": "TVR 3 live",
     "behaviorHints": {
       "isLive": true
-    }
+    },
+    "videos": [
+      {
+        "id": "rotv:tvr3",
+        "title": "TVR 3 live",
+        "streams": [
+          {
+            "name": "TVR Live",
+            "title": "TVR 3 live",
+            "url": "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8",
+            "behaviorHints": {
+              "notWebReady": true
+            }
+          }
+        ]
+      }
+    ]
   }
 }

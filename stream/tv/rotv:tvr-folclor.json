@@ -3,7 +3,10 @@
     {
       "name": "TVR Live",
       "title": "TVR Folclor live",
-      "url": "https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8"
+      "url": "https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
     }
   ]
 }

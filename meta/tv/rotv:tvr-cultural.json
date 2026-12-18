@@ -6,6 +6,22 @@
     "description": "TVR Cultural live",
     "behaviorHints": {
       "isLive": true
-    }
+    },
+    "videos": [
+      {
+        "id": "rotv:tvr-cultural",
+        "title": "TVR Cultural live",
+        "streams": [
+          {
+            "name": "TVR Live",
+            "title": "TVR Cultural live",
+            "url": "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8",
+            "behaviorHints": {
+              "notWebReady": true
+            }
+          }
+        ]
+      }
+    ]
   }
 }
