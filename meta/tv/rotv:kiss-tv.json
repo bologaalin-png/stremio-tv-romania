@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:kiss-tv",
+    "type": "tv",
+    "name": "Kiss TV",
+    "description": "Kiss TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:kiss-tv"
+    },
+    "poster": "https://i.imgur.com/NKfVymH.png",
+    "background": "https://i.imgur.com/NKfVymH.png",
+    "logo": "https://i.imgur.com/NKfVymH.png"
+  }
+}

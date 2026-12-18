@@ -1,0 +1,56 @@
+{
+  "metas": [
+    {
+      "id": "rotv:atomic-tv",
+      "type": "tv",
+      "name": "Atomic TV",
+      "description": "Atomic TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:atomic-tv"
+      },
+      "poster": "https://i.imgur.com/O4uI0Uy.png",
+      "logo": "https://i.imgur.com/O4uI0Uy.png"
+    },
+    {
+      "id": "rotv:kiss-tv",
+      "type": "tv",
+      "name": "Kiss TV",
+      "description": "Kiss TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:kiss-tv"
+      },
+      "poster": "https://i.imgur.com/NKfVymH.png",
+      "logo": "https://i.imgur.com/NKfVymH.png"
+    },
+    {
+      "id": "rotv:magic-tv",
+      "type": "tv",
+      "name": "Magic TV",
+      "description": "Magic TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:magic-tv"
+      },
+      "poster": "https://i.imgur.com/9izrr4d.png",
+      "logo": "https://i.imgur.com/9izrr4d.png"
+    },
+    {
+      "id": "rotv:tvr-folclor",
+      "type": "tv",
+      "name": "TVR Folclor",
+      "description": "TVR Folclor live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-folclor"
+      },
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
+      "posterShape": "landscape"
+    }
+  ]
+}

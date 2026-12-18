@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:atomic-tv",
+    "type": "tv",
+    "name": "Atomic TV",
+    "description": "Atomic TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:atomic-tv"
+    },
+    "poster": "https://i.imgur.com/O4uI0Uy.png",
+    "background": "https://i.imgur.com/O4uI0Uy.png",
+    "logo": "https://i.imgur.com/O4uI0Uy.png"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:agro-tv",
+    "type": "tv",
+    "name": "Agro TV",
+    "description": "Agro TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:agro-tv"
+    },
+    "poster": "https://i.imgur.com/S7X1PiC.png",
+    "background": "https://i.imgur.com/S7X1PiC.png",
+    "logo": "https://i.imgur.com/S7X1PiC.png"
+  }
+}

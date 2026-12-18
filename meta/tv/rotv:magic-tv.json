@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:magic-tv",
+    "type": "tv",
+    "name": "Magic TV",
+    "description": "Magic TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:magic-tv"
+    },
+    "poster": "https://i.imgur.com/9izrr4d.png",
+    "background": "https://i.imgur.com/9izrr4d.png",
+    "logo": "https://i.imgur.com/9izrr4d.png"
+  }
+}
