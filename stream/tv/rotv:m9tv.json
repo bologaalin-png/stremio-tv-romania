@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Live",
+      "title": "M9TV România live",
+      "url": "https://netstreaming.eu/m9tv.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

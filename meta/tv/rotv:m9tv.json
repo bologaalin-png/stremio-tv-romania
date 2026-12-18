@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:m9tv",
+    "type": "tv",
+    "name": "M9TV România",
+    "description": "M9TV România live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:m9tv"
+    },
+    "poster": "https://i.imgur.com/hRBNoVD.png",
+    "background": "https://i.imgur.com/hRBNoVD.png",
+    "logo": "https://i.imgur.com/hRBNoVD.png"
+  }
+}

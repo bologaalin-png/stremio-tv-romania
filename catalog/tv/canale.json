@@ -361,6 +361,19 @@
       },
       "poster": "https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp",
       "logo": "https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp"
+    },
+    {
+      "id": "rotv:m9tv",
+      "type": "tv",
+      "name": "M9TV România",
+      "description": "M9TV România live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:m9tv"
+      },
+      "poster": "https://i.imgur.com/hRBNoVD.png",
+      "logo": "https://i.imgur.com/hRBNoVD.png"
     }
   ]
 }
