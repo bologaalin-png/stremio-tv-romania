@@ -40,19 +40,6 @@
       "logo": "https://i.imgur.com/9izrr4d.png"
     },
     {
-      "id": "rotv:tvr-folclor",
-      "type": "tv",
-      "name": "TVR Folclor",
-      "description": "TVR Folclor live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-folclor"
-      },
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
-      "posterShape": "landscape"
-    },
-    {
       "id": "rotv:rock-tv",
       "type": "tv",
       "name": "Rock TV",
@@ -64,6 +51,19 @@
       },
       "poster": "https://i.imgur.com/VB88A5V.png",
       "logo": "https://i.imgur.com/VB88A5V.png"
+    },
+    {
+      "id": "rotv:tvr-folclor",
+      "type": "tv",
+      "name": "TVR Folclor",
+      "description": "TVR Folclor live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-folclor"
+      },
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
+      "posterShape": "landscape"
     }
   ]
 }

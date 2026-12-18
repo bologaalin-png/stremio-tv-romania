@@ -1,16 +1,16 @@
 {
   "metas": [
     {
-      "id": "rotv:tvr-info",
+      "id": "rotv:aleph-news",
       "type": "tv",
-      "name": "TVR Info",
-      "description": "TVR Info live",
+      "name": "Aleph News",
+      "description": "Aleph News live",
       "behaviorHints": {
         "isLive": true,
-        "defaultVideoId": "rotv:tvr-info"
+        "defaultVideoId": "rotv:aleph-news"
       },
-      "poster": "https://i.imgur.com/7oE7ThR.png",
-      "logo": "https://i.imgur.com/7oE7ThR.png",
+      "poster": "https://i.imgur.com/qPRQZMI.png",
+      "logo": "https://i.imgur.com/qPRQZMI.png",
       "posterShape": "landscape"
     },
     {
@@ -27,16 +27,16 @@
       "posterShape": "landscape"
     },
     {
-      "id": "rotv:aleph-news",
+      "id": "rotv:tvr-info",
       "type": "tv",
-      "name": "Aleph News",
-      "description": "Aleph News live",
+      "name": "TVR Info",
+      "description": "TVR Info live",
       "behaviorHints": {
         "isLive": true,
-        "defaultVideoId": "rotv:aleph-news"
+        "defaultVideoId": "rotv:tvr-info"
       },
-      "poster": "https://i.imgur.com/qPRQZMI.png",
-      "logo": "https://i.imgur.com/qPRQZMI.png",
+      "poster": "https://i.imgur.com/7oE7ThR.png",
+      "logo": "https://i.imgur.com/7oE7ThR.png",
       "posterShape": "landscape"
     }
   ]

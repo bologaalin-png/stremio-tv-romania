@@ -1,134 +1,17 @@
 {
   "metas": [
     {
-      "id": "rotv:tvr1",
+      "id": "rotv:agro-tv",
       "type": "tv",
-      "name": "TVR 1",
-      "description": "TVR 1 live",
+      "name": "Agro TV",
+      "description": "Agro TV live",
+      "posterShape": "landscape",
       "behaviorHints": {
         "isLive": true,
-        "defaultVideoId": "rotv:tvr1"
+        "defaultVideoId": "rotv:agro-tv"
       },
-      "poster": "https://i.imgur.com/CcUX1gB.png",
-      "logo": "https://i.imgur.com/CcUX1gB.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr2",
-      "type": "tv",
-      "name": "TVR 2",
-      "description": "TVR 2 live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr2"
-      },
-      "poster": "https://i.imgur.com/mKouHIZ.png",
-      "logo": "https://i.imgur.com/mKouHIZ.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr3",
-      "type": "tv",
-      "name": "TVR 3",
-      "description": "TVR 3 live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr3"
-      },
-      "poster": "https://i.imgur.com/yHCuTap.png",
-      "logo": "https://i.imgur.com/yHCuTap.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr-info",
-      "type": "tv",
-      "name": "TVR Info",
-      "description": "TVR Info live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-info"
-      },
-      "poster": "https://i.imgur.com/7oE7ThR.png",
-      "logo": "https://i.imgur.com/7oE7ThR.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr-sport",
-      "type": "tv",
-      "name": "TVR Sport",
-      "description": "TVR Sport live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-sport"
-      },
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvri",
-      "type": "tv",
-      "name": "TVR International",
-      "description": "TVR International live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvri"
-      },
-      "poster": "https://i.imgur.com/w28wcHs.png",
-      "logo": "https://i.imgur.com/w28wcHs.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr-cluj",
-      "type": "tv",
-      "name": "TVR Cluj",
-      "description": "TVR Cluj live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-cluj"
-      },
-      "poster": "https://i.imgur.com/RkDra93.png",
-      "logo": "https://i.imgur.com/RkDra93.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr-cultural",
-      "type": "tv",
-      "name": "TVR Cultural",
-      "description": "TVR Cultural live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-cultural"
-      },
-      "poster": "https://i.imgur.com/U9i70C9.png",
-      "logo": "https://i.imgur.com/U9i70C9.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr-folclor",
-      "type": "tv",
-      "name": "TVR Folclor",
-      "description": "TVR Folclor live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-folclor"
-      },
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:digi24",
-      "type": "tv",
-      "name": "Digi 24",
-      "description": "Digi 24 live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:digi24"
-      },
-      "poster": "https://i.imgur.com/qmRnD0M.png",
-      "logo": "https://i.imgur.com/qmRnD0M.png",
-      "posterShape": "landscape"
+      "poster": "https://i.imgur.com/S7X1PiC.png",
+      "logo": "https://i.imgur.com/S7X1PiC.png"
     },
     {
       "id": "rotv:aleph-news",
@@ -144,80 +27,17 @@
       "posterShape": "landscape"
     },
     {
-      "id": "rotv:tvr-craiova",
+      "id": "rotv:angelus-tv",
       "type": "tv",
-      "name": "TVR Craiova",
-      "description": "TVR Craiova live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-craiova"
-      },
-      "poster": "https://i.imgur.com/vxWbQiy.png",
-      "logo": "https://i.imgur.com/vxWbQiy.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr-iasi",
-      "type": "tv",
-      "name": "TVR Iași",
-      "description": "TVR Iași live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-iasi"
-      },
-      "poster": "https://i.imgur.com/Kxkihds.png",
-      "logo": "https://i.imgur.com/Kxkihds.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr-tgmures",
-      "type": "tv",
-      "name": "TVR Târgu Mureș",
-      "description": "TVR Târgu Mureș live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-tgmures"
-      },
-      "poster": "https://i.imgur.com/9Hptdqj.png",
-      "logo": "https://i.imgur.com/9Hptdqj.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr-timisoara",
-      "type": "tv",
-      "name": "TVR Timișoara",
-      "description": "TVR Timișoara live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-timisoara"
-      },
-      "poster": "https://i.imgur.com/0x6Edei.png",
-      "logo": "https://i.imgur.com/0x6Edei.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "rotv:tvr-moldova",
-      "type": "tv",
-      "name": "TVR Moldova",
-      "description": "TVR Moldova live",
+      "name": "Angelus TV",
+      "description": "Angelus TV live",
       "posterShape": "landscape",
       "behaviorHints": {
         "isLive": true,
-        "defaultVideoId": "rotv:tvr-moldova"
-      }
-    },
-    {
-      "id": "rotv:agro-tv",
-      "type": "tv",
-      "name": "Agro TV",
-      "description": "Agro TV live",
-      "posterShape": "landscape",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:agro-tv"
+        "defaultVideoId": "rotv:angelus-tv"
       },
-      "poster": "https://i.imgur.com/S7X1PiC.png",
-      "logo": "https://i.imgur.com/S7X1PiC.png"
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512"
     },
     {
       "id": "rotv:atomic-tv",
@@ -231,32 +51,6 @@
       },
       "poster": "https://i.imgur.com/O4uI0Uy.png",
       "logo": "https://i.imgur.com/O4uI0Uy.png"
-    },
-    {
-      "id": "rotv:kiss-tv",
-      "type": "tv",
-      "name": "Kiss TV",
-      "description": "Kiss TV live",
-      "posterShape": "landscape",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:kiss-tv"
-      },
-      "poster": "https://i.imgur.com/NKfVymH.png",
-      "logo": "https://i.imgur.com/NKfVymH.png"
-    },
-    {
-      "id": "rotv:magic-tv",
-      "type": "tv",
-      "name": "Magic TV",
-      "description": "Magic TV live",
-      "posterShape": "landscape",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:magic-tv"
-      },
-      "poster": "https://i.imgur.com/9izrr4d.png",
-      "logo": "https://i.imgur.com/9izrr4d.png"
     },
     {
       "id": "rotv:bihor-tv",
@@ -285,19 +79,6 @@
       "logo": "https://i.imgur.com/C5dIgsc.png"
     },
     {
-      "id": "rotv:angelus-tv",
-      "type": "tv",
-      "name": "Angelus TV",
-      "description": "Angelus TV live",
-      "posterShape": "landscape",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:angelus-tv"
-      },
-      "poster": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512"
-    },
-    {
       "id": "rotv:credo-tv",
       "type": "tv",
       "name": "Credo TV",
@@ -309,6 +90,58 @@
       },
       "poster": "https://i.imgur.com/RD4TgcM.png",
       "logo": "https://i.imgur.com/RD4TgcM.png"
+    },
+    {
+      "id": "rotv:digi24",
+      "type": "tv",
+      "name": "Digi 24",
+      "description": "Digi 24 live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:digi24"
+      },
+      "poster": "https://i.imgur.com/qmRnD0M.png",
+      "logo": "https://i.imgur.com/qmRnD0M.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:kiss-tv",
+      "type": "tv",
+      "name": "Kiss TV",
+      "description": "Kiss TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:kiss-tv"
+      },
+      "poster": "https://i.imgur.com/NKfVymH.png",
+      "logo": "https://i.imgur.com/NKfVymH.png"
+    },
+    {
+      "id": "rotv:m9tv",
+      "type": "tv",
+      "name": "M9TV România",
+      "description": "M9TV România live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:m9tv"
+      },
+      "poster": "https://i.imgur.com/hRBNoVD.png",
+      "logo": "https://i.imgur.com/hRBNoVD.png"
+    },
+    {
+      "id": "rotv:magic-tv",
+      "type": "tv",
+      "name": "Magic TV",
+      "description": "Magic TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:magic-tv"
+      },
+      "poster": "https://i.imgur.com/9izrr4d.png",
+      "logo": "https://i.imgur.com/9izrr4d.png"
     },
     {
       "id": "rotv:rock-tv",
@@ -350,6 +183,186 @@
       "logo": "https://i.imgur.com/CheqyWH.png"
     },
     {
+      "id": "rotv:tvr1",
+      "type": "tv",
+      "name": "TVR 1",
+      "description": "TVR 1 live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr1"
+      },
+      "poster": "https://i.imgur.com/CcUX1gB.png",
+      "logo": "https://i.imgur.com/CcUX1gB.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr2",
+      "type": "tv",
+      "name": "TVR 2",
+      "description": "TVR 2 live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr2"
+      },
+      "poster": "https://i.imgur.com/mKouHIZ.png",
+      "logo": "https://i.imgur.com/mKouHIZ.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr3",
+      "type": "tv",
+      "name": "TVR 3",
+      "description": "TVR 3 live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr3"
+      },
+      "poster": "https://i.imgur.com/yHCuTap.png",
+      "logo": "https://i.imgur.com/yHCuTap.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-cluj",
+      "type": "tv",
+      "name": "TVR Cluj",
+      "description": "TVR Cluj live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-cluj"
+      },
+      "poster": "https://i.imgur.com/RkDra93.png",
+      "logo": "https://i.imgur.com/RkDra93.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-craiova",
+      "type": "tv",
+      "name": "TVR Craiova",
+      "description": "TVR Craiova live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-craiova"
+      },
+      "poster": "https://i.imgur.com/vxWbQiy.png",
+      "logo": "https://i.imgur.com/vxWbQiy.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-cultural",
+      "type": "tv",
+      "name": "TVR Cultural",
+      "description": "TVR Cultural live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-cultural"
+      },
+      "poster": "https://i.imgur.com/U9i70C9.png",
+      "logo": "https://i.imgur.com/U9i70C9.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-folclor",
+      "type": "tv",
+      "name": "TVR Folclor",
+      "description": "TVR Folclor live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-folclor"
+      },
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-iasi",
+      "type": "tv",
+      "name": "TVR Iași",
+      "description": "TVR Iași live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-iasi"
+      },
+      "poster": "https://i.imgur.com/Kxkihds.png",
+      "logo": "https://i.imgur.com/Kxkihds.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-info",
+      "type": "tv",
+      "name": "TVR Info",
+      "description": "TVR Info live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-info"
+      },
+      "poster": "https://i.imgur.com/7oE7ThR.png",
+      "logo": "https://i.imgur.com/7oE7ThR.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvri",
+      "type": "tv",
+      "name": "TVR International",
+      "description": "TVR International live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvri"
+      },
+      "poster": "https://i.imgur.com/w28wcHs.png",
+      "logo": "https://i.imgur.com/w28wcHs.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-moldova",
+      "type": "tv",
+      "name": "TVR Moldova",
+      "description": "TVR Moldova live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-moldova"
+      }
+    },
+    {
+      "id": "rotv:tvr-sport",
+      "type": "tv",
+      "name": "TVR Sport",
+      "description": "TVR Sport live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-sport"
+      },
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-timisoara",
+      "type": "tv",
+      "name": "TVR Timișoara",
+      "description": "TVR Timișoara live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-timisoara"
+      },
+      "poster": "https://i.imgur.com/0x6Edei.png",
+      "logo": "https://i.imgur.com/0x6Edei.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-tgmures",
+      "type": "tv",
+      "name": "TVR Târgu Mureș",
+      "description": "TVR Târgu Mureș live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-tgmures"
+      },
+      "poster": "https://i.imgur.com/9Hptdqj.png",
+      "logo": "https://i.imgur.com/9Hptdqj.png",
+      "posterShape": "landscape"
+    },
+    {
       "id": "rotv:zece-tv",
       "type": "tv",
       "name": "Zece TV",
@@ -361,19 +374,6 @@
       },
       "poster": "https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp",
       "logo": "https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp"
-    },
-    {
-      "id": "rotv:m9tv",
-      "type": "tv",
-      "name": "M9TV România",
-      "description": "M9TV România live",
-      "posterShape": "landscape",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:m9tv"
-      },
-      "poster": "https://i.imgur.com/hRBNoVD.png",
-      "logo": "https://i.imgur.com/hRBNoVD.png"
     }
   ]
 }

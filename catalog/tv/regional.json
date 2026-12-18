@@ -1,6 +1,32 @@
 {
   "metas": [
     {
+      "id": "rotv:bihor-tv",
+      "type": "tv",
+      "name": "Bihor TV",
+      "description": "Bihor TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:bihor-tv"
+      },
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/d/d8/Bihortvlogo.png/revision/latest/scale-to-width-down/1000?cb=20241223065621",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d8/Bihortvlogo.png/revision/latest/scale-to-width-down/1000?cb=20241223065621"
+    },
+    {
+      "id": "rotv:columna-tv",
+      "type": "tv",
+      "name": "Columna TV",
+      "description": "Columna TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:columna-tv"
+      },
+      "poster": "https://i.imgur.com/C5dIgsc.png",
+      "logo": "https://i.imgur.com/C5dIgsc.png"
+    },
+    {
       "id": "rotv:tvr-cluj",
       "type": "tv",
       "name": "TVR Cluj",
@@ -40,17 +66,15 @@
       "posterShape": "landscape"
     },
     {
-      "id": "rotv:tvr-tgmures",
+      "id": "rotv:tvr-moldova",
       "type": "tv",
-      "name": "TVR Târgu Mureș",
-      "description": "TVR Târgu Mureș live",
+      "name": "TVR Moldova",
+      "description": "TVR Moldova live",
+      "posterShape": "landscape",
       "behaviorHints": {
         "isLive": true,
-        "defaultVideoId": "rotv:tvr-tgmures"
-      },
-      "poster": "https://i.imgur.com/9Hptdqj.png",
-      "logo": "https://i.imgur.com/9Hptdqj.png",
-      "posterShape": "landscape"
+        "defaultVideoId": "rotv:tvr-moldova"
+      }
     },
     {
       "id": "rotv:tvr-timisoara",
@@ -66,41 +90,17 @@
       "posterShape": "landscape"
     },
     {
-      "id": "rotv:tvr-moldova",
+      "id": "rotv:tvr-tgmures",
       "type": "tv",
-      "name": "TVR Moldova",
-      "description": "TVR Moldova live",
-      "posterShape": "landscape",
+      "name": "TVR Târgu Mureș",
+      "description": "TVR Târgu Mureș live",
       "behaviorHints": {
         "isLive": true,
-        "defaultVideoId": "rotv:tvr-moldova"
-      }
-    },
-    {
-      "id": "rotv:bihor-tv",
-      "type": "tv",
-      "name": "Bihor TV",
-      "description": "Bihor TV live",
-      "posterShape": "landscape",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:bihor-tv"
+        "defaultVideoId": "rotv:tvr-tgmures"
       },
-      "poster": "https://static.wikia.nocookie.net/logopedia/images/d/d8/Bihortvlogo.png/revision/latest/scale-to-width-down/1000?cb=20241223065621",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d8/Bihortvlogo.png/revision/latest/scale-to-width-down/1000?cb=20241223065621"
-    },
-    {
-      "id": "rotv:columna-tv",
-      "type": "tv",
-      "name": "Columna TV",
-      "description": "Columna TV live",
-      "posterShape": "landscape",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:columna-tv"
-      },
-      "poster": "https://i.imgur.com/C5dIgsc.png",
-      "logo": "https://i.imgur.com/C5dIgsc.png"
+      "poster": "https://i.imgur.com/9Hptdqj.png",
+      "logo": "https://i.imgur.com/9Hptdqj.png",
+      "posterShape": "landscape"
     }
   ]
 }
