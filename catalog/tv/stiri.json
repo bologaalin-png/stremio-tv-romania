@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "rotv:aleph-business",
+      "type": "tv",
+      "name": "Aleph Business",
+      "description": "Aleph Business live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:aleph-business"
+      },
+      "poster": "https://i.imgur.com/IqvZBeo.png",
+      "logo": "https://i.imgur.com/IqvZBeo.png"
+    },
+    {
       "id": "rotv:aleph-news",
       "type": "tv",
       "name": "Aleph News",

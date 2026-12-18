@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "rotv:aleph-business",
+    "type": "tv",
+    "name": "Aleph Business",
+    "description": "Aleph Business live",
+    "posterShape": "landscape",
+    "genres": [
+      "Știri"
+    ],
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:aleph-business"
+    },
+    "poster": "https://i.imgur.com/IqvZBeo.png",
+    "background": "https://i.imgur.com/IqvZBeo.png",
+    "logo": "https://i.imgur.com/IqvZBeo.png"
+  }
+}
