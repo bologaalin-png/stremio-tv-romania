@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "rotv:tvr-info",
+    "type": "tv",
+    "name": "TVR Info",
+    "description": "TVR Info live pe TVR+",
+    "behaviorHints": {
+      "isLive": true
+    }
+  }
+}

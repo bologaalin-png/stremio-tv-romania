@@ -1,0 +1,29 @@
+{
+  "id": "ro.bologa.tv-oficial",
+  "version": "1.0.0",
+  "name": "TV România Oficial",
+  "description": "Canale TV românești gratuite, prin paginile oficiale TVR+",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "tv"
+  ],
+  "idPrefixes": [
+    "rotv:"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "canale",
+      "name": "Canale TV România",
+      "extra": [
+        {
+          "name": "search"
+        }
+      ]
+    }
+  ]
+}

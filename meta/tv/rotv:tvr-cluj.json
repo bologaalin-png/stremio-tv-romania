@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "rotv:tvr-cluj",
+    "type": "tv",
+    "name": "TVR Cluj",
+    "description": "TVR Cluj live pe TVR+",
+    "behaviorHints": {
+      "isLive": true
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "rotv:tvr3",
+    "type": "tv",
+    "name": "TVR 3",
+    "description": "TVR 3 live pe TVR+",
+    "behaviorHints": {
+      "isLive": true
+    }
+  }
+}

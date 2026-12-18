@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "id": "rotv:tvr-sport",
+    "type": "tv",
+    "name": "TVR Sport",
+    "description": "TVR Sport live pe TVR+",
+    "behaviorHints": {
+      "isLive": true
+    }
+  }
+}

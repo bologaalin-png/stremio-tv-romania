@@ -1,0 +1,67 @@
+{
+  "metas": [
+    {
+      "id": "rotv:tvr1",
+      "type": "tv",
+      "name": "TVR 1",
+      "description": "TVR 1 live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "id": "rotv:tvr2",
+      "type": "tv",
+      "name": "TVR 2",
+      "description": "TVR 2 live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "id": "rotv:tvr3",
+      "type": "tv",
+      "name": "TVR 3",
+      "description": "TVR 3 live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "id": "rotv:tvr-info",
+      "type": "tv",
+      "name": "TVR Info",
+      "description": "TVR Info live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "id": "rotv:tvr-sport",
+      "type": "tv",
+      "name": "TVR Sport",
+      "description": "TVR Sport live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "id": "rotv:tvri",
+      "type": "tv",
+      "name": "TVR International",
+      "description": "TVR International live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "id": "rotv:tvr-cluj",
+      "type": "tv",
+      "name": "TVR Cluj",
+      "description": "TVR Cluj live, gratuit și legal pe TVR+ (poate cere cont gratuit)",
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
