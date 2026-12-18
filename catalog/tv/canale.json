@@ -7,7 +7,9 @@
       "description": "TVR 1 live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://i.imgur.com/CcUX1gB.png",
+      "logo": "https://i.imgur.com/CcUX1gB.png"
     },
     {
       "id": "rotv:tvr2",
@@ -16,7 +18,9 @@
       "description": "TVR 2 live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://i.imgur.com/mKouHIZ.png",
+      "logo": "https://i.imgur.com/mKouHIZ.png"
     },
     {
       "id": "rotv:tvr3",
@@ -25,7 +29,9 @@
       "description": "TVR 3 live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://i.imgur.com/yHCuTap.png",
+      "logo": "https://i.imgur.com/yHCuTap.png"
     },
     {
       "id": "rotv:tvr-info",
@@ -34,7 +40,9 @@
       "description": "TVR Info live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://i.imgur.com/7oE7ThR.png",
+      "logo": "https://i.imgur.com/7oE7ThR.png"
     },
     {
       "id": "rotv:tvr-sport",
@@ -43,7 +51,9 @@
       "description": "TVR Sport live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png"
     },
     {
       "id": "rotv:tvri",
@@ -52,7 +62,9 @@
       "description": "TVR International live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://i.imgur.com/w28wcHs.png",
+      "logo": "https://i.imgur.com/w28wcHs.png"
     },
     {
       "id": "rotv:tvr-cluj",
@@ -61,7 +73,9 @@
       "description": "TVR Cluj live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://i.imgur.com/RkDra93.png",
+      "logo": "https://i.imgur.com/RkDra93.png"
     },
     {
       "id": "rotv:tvr-cultural",
@@ -70,7 +84,9 @@
       "description": "TVR Cultural live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://i.imgur.com/U9i70C9.png",
+      "logo": "https://i.imgur.com/U9i70C9.png"
     },
     {
       "id": "rotv:tvr-folclor",
@@ -79,7 +95,9 @@
       "description": "TVR Folclor live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png"
     },
     {
       "id": "rotv:digi24",
@@ -88,7 +106,9 @@
       "description": "Digi 24 live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://i.imgur.com/qmRnD0M.png",
+      "logo": "https://i.imgur.com/qmRnD0M.png"
     },
     {
       "id": "rotv:aleph-news",
@@ -97,7 +117,53 @@
       "description": "Aleph News live",
       "behaviorHints": {
         "isLive": true
-      }
+      },
+      "poster": "https://i.imgur.com/qPRQZMI.png",
+      "logo": "https://i.imgur.com/qPRQZMI.png"
+    },
+    {
+      "id": "rotv:tvr-craiova",
+      "type": "tv",
+      "name": "TVR Craiova",
+      "description": "TVR Craiova live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/vxWbQiy.png",
+      "logo": "https://i.imgur.com/vxWbQiy.png"
+    },
+    {
+      "id": "rotv:tvr-iasi",
+      "type": "tv",
+      "name": "TVR Iași",
+      "description": "TVR Iași live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/Kxkihds.png",
+      "logo": "https://i.imgur.com/Kxkihds.png"
+    },
+    {
+      "id": "rotv:tvr-tgmures",
+      "type": "tv",
+      "name": "TVR Târgu Mureș",
+      "description": "TVR Târgu Mureș live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/9Hptdqj.png",
+      "logo": "https://i.imgur.com/9Hptdqj.png"
+    },
+    {
+      "id": "rotv:tvr-timisoara",
+      "type": "tv",
+      "name": "TVR Timișoara",
+      "description": "TVR Timișoara live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/0x6Edei.png",
+      "logo": "https://i.imgur.com/0x6Edei.png"
     }
   ]
 }

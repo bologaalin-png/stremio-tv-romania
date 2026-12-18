@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Live",
+      "title": "TVR Craiova live",
+      "url": "https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

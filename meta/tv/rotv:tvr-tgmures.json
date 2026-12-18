@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "rotv:tvr-tgmures",
+    "type": "tv",
+    "name": "TVR Târgu Mureș",
+    "description": "TVR Târgu Mureș live",
+    "behaviorHints": {
+      "isLive": true
+    },
+    "videos": [
+      {
+        "id": "rotv:tvr-tgmures",
+        "title": "TVR Târgu Mureș live",
+        "streams": [
+          {
+            "name": "Live",
+            "title": "TVR Târgu Mureș live",
+            "url": "https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8",
+            "behaviorHints": {
+              "notWebReady": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

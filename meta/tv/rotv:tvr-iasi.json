@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "rotv:tvr-iasi",
+    "type": "tv",
+    "name": "TVR Iași",
+    "description": "TVR Iași live",
+    "behaviorHints": {
+      "isLive": true
+    },
+    "videos": [
+      {
+        "id": "rotv:tvr-iasi",
+        "title": "TVR Iași live",
+        "streams": [
+          {
+            "name": "Live",
+            "title": "TVR Iași live",
+            "url": "https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8",
+            "behaviorHints": {
+              "notWebReady": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
