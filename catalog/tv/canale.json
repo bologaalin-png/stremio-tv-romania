@@ -261,6 +261,32 @@
       "logo": "https://i.imgur.com/CheqyWH.png"
     },
     {
+      "id": "rotv:telestar1",
+      "type": "tv",
+      "name": "Telestar 1",
+      "description": "Telestar 1 live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:telestar1"
+      },
+      "poster": "https://i.imgur.com/BTKh5ef.png",
+      "logo": "https://i.imgur.com/BTKh5ef.png"
+    },
+    {
+      "id": "rotv:tequila-music",
+      "type": "tv",
+      "name": "Tequila Music TV",
+      "description": "Tequila Music TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tequila-music"
+      },
+      "poster": "https://tequilamusic.net/imagini/tv-logo.png",
+      "logo": "https://tequilamusic.net/imagini/tv-logo.png"
+    },
+    {
       "id": "rotv:tv1-sm",
       "type": "tv",
       "name": "TV1 Satu Mare",

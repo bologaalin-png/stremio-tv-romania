@@ -53,6 +53,19 @@
       "logo": "https://i.imgur.com/VB88A5V.png"
     },
     {
+      "id": "rotv:tequila-music",
+      "type": "tv",
+      "name": "Tequila Music TV",
+      "description": "Tequila Music TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tequila-music"
+      },
+      "poster": "https://tequilamusic.net/imagini/tv-logo.png",
+      "logo": "https://tequilamusic.net/imagini/tv-logo.png"
+    },
+    {
       "id": "rotv:tvr-folclor",
       "type": "tv",
       "name": "TVR Folclor",

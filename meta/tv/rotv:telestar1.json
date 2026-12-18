@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:telestar1",
+    "type": "tv",
+    "name": "Telestar 1",
+    "description": "Telestar 1 live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:telestar1"
+    },
+    "poster": "https://i.imgur.com/BTKh5ef.png",
+    "background": "https://i.imgur.com/BTKh5ef.png",
+    "logo": "https://i.imgur.com/BTKh5ef.png"
+  }
+}

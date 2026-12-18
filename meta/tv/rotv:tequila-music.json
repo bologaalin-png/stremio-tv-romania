@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:tequila-music",
+    "type": "tv",
+    "name": "Tequila Music TV",
+    "description": "Tequila Music TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:tequila-music"
+    },
+    "poster": "https://tequilamusic.net/imagini/tv-logo.png",
+    "background": "https://tequilamusic.net/imagini/tv-logo.png",
+    "logo": "https://tequilamusic.net/imagini/tv-logo.png"
+  }
+}
