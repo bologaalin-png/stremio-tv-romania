@@ -11,6 +11,9 @@
     "poster": "https://i.imgur.com/Kxkihds.png",
     "background": "https://i.imgur.com/Kxkihds.png",
     "logo": "https://i.imgur.com/Kxkihds.png",
-    "posterShape": "landscape"
+    "posterShape": "landscape",
+    "genres": [
+      "Regional"
+    ]
   }
 }

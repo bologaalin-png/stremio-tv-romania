@@ -11,6 +11,9 @@
     "poster": "https://i.imgur.com/7oE7ThR.png",
     "background": "https://i.imgur.com/7oE7ThR.png",
     "logo": "https://i.imgur.com/7oE7ThR.png",
-    "posterShape": "landscape"
+    "posterShape": "landscape",
+    "genres": [
+      "Știri"
+    ]
   }
 }

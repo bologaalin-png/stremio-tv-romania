@@ -11,6 +11,9 @@
     },
     "poster": "https://tequilamusic.net/imagini/tv-logo.png",
     "background": "https://tequilamusic.net/imagini/tv-logo.png",
-    "logo": "https://tequilamusic.net/imagini/tv-logo.png"
+    "logo": "https://tequilamusic.net/imagini/tv-logo.png",
+    "genres": [
+      "Muzică"
+    ]
   }
 }

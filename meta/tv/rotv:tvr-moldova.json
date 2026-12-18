@@ -8,6 +8,9 @@
       "isLive": true,
       "defaultVideoId": "rotv:tvr-moldova"
     },
-    "posterShape": "landscape"
+    "posterShape": "landscape",
+    "genres": [
+      "Regional"
+    ]
   }
 }

@@ -11,6 +11,9 @@
     },
     "poster": "https://i.imgur.com/C5dIgsc.png",
     "background": "https://i.imgur.com/C5dIgsc.png",
-    "logo": "https://i.imgur.com/C5dIgsc.png"
+    "logo": "https://i.imgur.com/C5dIgsc.png",
+    "genres": [
+      "Regional"
+    ]
   }
 }
