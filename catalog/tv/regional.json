@@ -1,0 +1,59 @@
+{
+  "metas": [
+    {
+      "id": "rotv:tvr-cluj",
+      "type": "tv",
+      "name": "TVR Cluj",
+      "description": "TVR Cluj live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/RkDra93.png",
+      "logo": "https://i.imgur.com/RkDra93.png"
+    },
+    {
+      "id": "rotv:tvr-craiova",
+      "type": "tv",
+      "name": "TVR Craiova",
+      "description": "TVR Craiova live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/vxWbQiy.png",
+      "logo": "https://i.imgur.com/vxWbQiy.png"
+    },
+    {
+      "id": "rotv:tvr-iasi",
+      "type": "tv",
+      "name": "TVR Iași",
+      "description": "TVR Iași live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/Kxkihds.png",
+      "logo": "https://i.imgur.com/Kxkihds.png"
+    },
+    {
+      "id": "rotv:tvr-tgmures",
+      "type": "tv",
+      "name": "TVR Târgu Mureș",
+      "description": "TVR Târgu Mureș live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/9Hptdqj.png",
+      "logo": "https://i.imgur.com/9Hptdqj.png"
+    },
+    {
+      "id": "rotv:tvr-timisoara",
+      "type": "tv",
+      "name": "TVR Timișoara",
+      "description": "TVR Timișoara live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/0x6Edei.png",
+      "logo": "https://i.imgur.com/0x6Edei.png"
+    }
+  ]
+}

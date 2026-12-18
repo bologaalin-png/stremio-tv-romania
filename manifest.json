@@ -1,6 +1,6 @@
 {
   "id": "ro.bologa.tv-oficial",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "name": "TV România Oficial",
   "description": "Canale TV românești gratuite, prin paginile oficiale TVR+",
   "resources": [
@@ -24,6 +24,21 @@
           "name": "search"
         }
       ]
+    },
+    {
+      "type": "tv",
+      "id": "stiri",
+      "name": "Știri"
+    },
+    {
+      "type": "tv",
+      "id": "sport",
+      "name": "Sport"
+    },
+    {
+      "type": "tv",
+      "id": "regional",
+      "name": "Regional"
     }
   ]
 }

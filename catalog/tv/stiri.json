@@ -1,0 +1,37 @@
+{
+  "metas": [
+    {
+      "id": "rotv:tvr-info",
+      "type": "tv",
+      "name": "TVR Info",
+      "description": "TVR Info live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/7oE7ThR.png",
+      "logo": "https://i.imgur.com/7oE7ThR.png"
+    },
+    {
+      "id": "rotv:digi24",
+      "type": "tv",
+      "name": "Digi 24",
+      "description": "Digi 24 live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/qmRnD0M.png",
+      "logo": "https://i.imgur.com/qmRnD0M.png"
+    },
+    {
+      "id": "rotv:aleph-news",
+      "type": "tv",
+      "name": "Aleph News",
+      "description": "Aleph News live",
+      "behaviorHints": {
+        "isLive": true
+      },
+      "poster": "https://i.imgur.com/qPRQZMI.png",
+      "logo": "https://i.imgur.com/qPRQZMI.png"
+    }
+  ]
+}
