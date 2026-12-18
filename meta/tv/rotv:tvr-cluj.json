@@ -5,7 +5,8 @@
     "name": "TVR Cluj",
     "description": "TVR Cluj live",
     "behaviorHints": {
-      "isLive": true
+      "isLive": true,
+      "defaultVideoId": "rotv:tvr-cluj"
     },
     "videos": [
       {

@@ -5,7 +5,8 @@
     "name": "Aleph News",
     "description": "Aleph News live",
     "behaviorHints": {
-      "isLive": true
+      "isLive": true,
+      "defaultVideoId": "rotv:aleph-news"
     },
     "videos": [
       {

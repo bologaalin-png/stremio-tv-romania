@@ -5,7 +5,8 @@
     "name": "TVR Folclor",
     "description": "TVR Folclor live",
     "behaviorHints": {
-      "isLive": true
+      "isLive": true,
+      "defaultVideoId": "rotv:tvr-folclor"
     },
     "videos": [
       {

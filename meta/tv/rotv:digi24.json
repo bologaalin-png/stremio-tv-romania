@@ -5,7 +5,8 @@
     "name": "Digi 24",
     "description": "Digi 24 live",
     "behaviorHints": {
-      "isLive": true
+      "isLive": true,
+      "defaultVideoId": "rotv:digi24"
     },
     "videos": [
       {

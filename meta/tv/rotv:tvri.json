@@ -5,7 +5,8 @@
     "name": "TVR International",
     "description": "TVR International live",
     "behaviorHints": {
-      "isLive": true
+      "isLive": true,
+      "defaultVideoId": "rotv:tvri"
     },
     "videos": [
       {

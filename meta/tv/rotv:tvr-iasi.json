@@ -5,7 +5,8 @@
     "name": "TVR Iași",
     "description": "TVR Iași live",
     "behaviorHints": {
-      "isLive": true
+      "isLive": true,
+      "defaultVideoId": "rotv:tvr-iasi"
     },
     "videos": [
       {

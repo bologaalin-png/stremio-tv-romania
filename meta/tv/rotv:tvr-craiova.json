@@ -5,7 +5,8 @@
     "name": "TVR Craiova",
     "description": "TVR Craiova live",
     "behaviorHints": {
-      "isLive": true
+      "isLive": true,
+      "defaultVideoId": "rotv:tvr-craiova"
     },
     "videos": [
       {

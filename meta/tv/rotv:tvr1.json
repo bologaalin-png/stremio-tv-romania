@@ -5,7 +5,8 @@
     "name": "TVR 1",
     "description": "TVR 1 live",
     "behaviorHints": {
-      "isLive": true
+      "isLive": true,
+      "defaultVideoId": "rotv:tvr1"
     },
     "videos": [
       {

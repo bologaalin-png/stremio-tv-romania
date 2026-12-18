@@ -6,7 +6,8 @@
       "name": "TVR Cluj",
       "description": "TVR Cluj live",
       "behaviorHints": {
-        "isLive": true
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-cluj"
       },
       "poster": "https://i.imgur.com/RkDra93.png",
       "logo": "https://i.imgur.com/RkDra93.png"
@@ -17,7 +18,8 @@
       "name": "TVR Craiova",
       "description": "TVR Craiova live",
       "behaviorHints": {
-        "isLive": true
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-craiova"
       },
       "poster": "https://i.imgur.com/vxWbQiy.png",
       "logo": "https://i.imgur.com/vxWbQiy.png"
@@ -28,7 +30,8 @@
       "name": "TVR Iași",
       "description": "TVR Iași live",
       "behaviorHints": {
-        "isLive": true
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-iasi"
       },
       "poster": "https://i.imgur.com/Kxkihds.png",
       "logo": "https://i.imgur.com/Kxkihds.png"
@@ -39,7 +42,8 @@
       "name": "TVR Târgu Mureș",
       "description": "TVR Târgu Mureș live",
       "behaviorHints": {
-        "isLive": true
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-tgmures"
       },
       "poster": "https://i.imgur.com/9Hptdqj.png",
       "logo": "https://i.imgur.com/9Hptdqj.png"
@@ -50,7 +54,8 @@
       "name": "TVR Timișoara",
       "description": "TVR Timișoara live",
       "behaviorHints": {
-        "isLive": true
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-timisoara"
       },
       "poster": "https://i.imgur.com/0x6Edei.png",
       "logo": "https://i.imgur.com/0x6Edei.png"
