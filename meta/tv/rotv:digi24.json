@@ -7,22 +7,6 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:digi24"
-    },
-    "videos": [
-      {
-        "id": "rotv:digi24",
-        "title": "Digi 24 live",
-        "streams": [
-          {
-            "name": "Live",
-            "title": "Digi 24 live",
-            "url": "https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8",
-            "behaviorHints": {
-              "notWebReady": true
-            }
-          }
-        ]
-      }
-    ]
+    }
   }
 }

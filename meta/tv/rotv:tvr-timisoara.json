@@ -7,22 +7,6 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvr-timisoara"
-    },
-    "videos": [
-      {
-        "id": "rotv:tvr-timisoara",
-        "title": "TVR Timișoara live",
-        "streams": [
-          {
-            "name": "Live",
-            "title": "TVR Timișoara live",
-            "url": "https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8",
-            "behaviorHints": {
-              "notWebReady": true
-            }
-          }
-        ]
-      }
-    ]
+    }
   }
 }

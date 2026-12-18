@@ -7,22 +7,6 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvr-cluj"
-    },
-    "videos": [
-      {
-        "id": "rotv:tvr-cluj",
-        "title": "TVR Cluj live",
-        "streams": [
-          {
-            "name": "TVR Live",
-            "title": "TVR Cluj live",
-            "url": "https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8",
-            "behaviorHints": {
-              "notWebReady": true
-            }
-          }
-        ]
-      }
-    ]
+    }
   }
 }

@@ -7,22 +7,6 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvri"
-    },
-    "videos": [
-      {
-        "id": "rotv:tvri",
-        "title": "TVR International live",
-        "streams": [
-          {
-            "name": "TVR Live",
-            "title": "TVR International live",
-            "url": "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8",
-            "behaviorHints": {
-              "notWebReady": true
-            }
-          }
-        ]
-      }
-    ]
+    }
   }
 }

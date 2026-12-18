@@ -7,22 +7,6 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:aleph-news"
-    },
-    "videos": [
-      {
-        "id": "rotv:aleph-news",
-        "title": "Aleph News live",
-        "streams": [
-          {
-            "name": "Live",
-            "title": "Aleph News live",
-            "url": "https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8",
-            "behaviorHints": {
-              "notWebReady": true
-            }
-          }
-        ]
-      }
-    ]
+    }
   }
 }

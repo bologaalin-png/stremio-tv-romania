@@ -7,22 +7,6 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvr1"
-    },
-    "videos": [
-      {
-        "id": "rotv:tvr1",
-        "title": "TVR 1 live",
-        "streams": [
-          {
-            "name": "TVR Live",
-            "title": "TVR 1 live",
-            "url": "https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8",
-            "behaviorHints": {
-              "notWebReady": true
-            }
-          }
-        ]
-      }
-    ]
+    }
   }
 }

@@ -7,22 +7,6 @@
     "behaviorHints": {
       "isLive": true,
       "defaultVideoId": "rotv:tvr-sport"
-    },
-    "videos": [
-      {
-        "id": "rotv:tvr-sport",
-        "title": "TVR Sport live",
-        "streams": [
-          {
-            "name": "TVR Live",
-            "title": "TVR Sport live",
-            "url": "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8",
-            "behaviorHints": {
-              "notWebReady": true
-            }
-          }
-        ]
-      }
-    ]
+    }
   }
 }
