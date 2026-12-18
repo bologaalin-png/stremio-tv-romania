@@ -10,7 +10,8 @@
         "defaultVideoId": "rotv:tvr1"
       },
       "poster": "https://i.imgur.com/CcUX1gB.png",
-      "logo": "https://i.imgur.com/CcUX1gB.png"
+      "logo": "https://i.imgur.com/CcUX1gB.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr2",
@@ -22,7 +23,8 @@
         "defaultVideoId": "rotv:tvr2"
       },
       "poster": "https://i.imgur.com/mKouHIZ.png",
-      "logo": "https://i.imgur.com/mKouHIZ.png"
+      "logo": "https://i.imgur.com/mKouHIZ.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr3",
@@ -34,7 +36,8 @@
         "defaultVideoId": "rotv:tvr3"
       },
       "poster": "https://i.imgur.com/yHCuTap.png",
-      "logo": "https://i.imgur.com/yHCuTap.png"
+      "logo": "https://i.imgur.com/yHCuTap.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr-info",
@@ -46,7 +49,8 @@
         "defaultVideoId": "rotv:tvr-info"
       },
       "poster": "https://i.imgur.com/7oE7ThR.png",
-      "logo": "https://i.imgur.com/7oE7ThR.png"
+      "logo": "https://i.imgur.com/7oE7ThR.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr-sport",
@@ -58,7 +62,8 @@
         "defaultVideoId": "rotv:tvr-sport"
       },
       "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png"
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvri",
@@ -70,7 +75,8 @@
         "defaultVideoId": "rotv:tvri"
       },
       "poster": "https://i.imgur.com/w28wcHs.png",
-      "logo": "https://i.imgur.com/w28wcHs.png"
+      "logo": "https://i.imgur.com/w28wcHs.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr-cluj",
@@ -82,7 +88,8 @@
         "defaultVideoId": "rotv:tvr-cluj"
       },
       "poster": "https://i.imgur.com/RkDra93.png",
-      "logo": "https://i.imgur.com/RkDra93.png"
+      "logo": "https://i.imgur.com/RkDra93.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr-cultural",
@@ -94,7 +101,8 @@
         "defaultVideoId": "rotv:tvr-cultural"
       },
       "poster": "https://i.imgur.com/U9i70C9.png",
-      "logo": "https://i.imgur.com/U9i70C9.png"
+      "logo": "https://i.imgur.com/U9i70C9.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr-folclor",
@@ -106,7 +114,8 @@
         "defaultVideoId": "rotv:tvr-folclor"
       },
       "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png"
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:digi24",
@@ -118,7 +127,8 @@
         "defaultVideoId": "rotv:digi24"
       },
       "poster": "https://i.imgur.com/qmRnD0M.png",
-      "logo": "https://i.imgur.com/qmRnD0M.png"
+      "logo": "https://i.imgur.com/qmRnD0M.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:aleph-news",
@@ -130,7 +140,8 @@
         "defaultVideoId": "rotv:aleph-news"
       },
       "poster": "https://i.imgur.com/qPRQZMI.png",
-      "logo": "https://i.imgur.com/qPRQZMI.png"
+      "logo": "https://i.imgur.com/qPRQZMI.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr-craiova",
@@ -142,7 +153,8 @@
         "defaultVideoId": "rotv:tvr-craiova"
       },
       "poster": "https://i.imgur.com/vxWbQiy.png",
-      "logo": "https://i.imgur.com/vxWbQiy.png"
+      "logo": "https://i.imgur.com/vxWbQiy.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr-iasi",
@@ -154,7 +166,8 @@
         "defaultVideoId": "rotv:tvr-iasi"
       },
       "poster": "https://i.imgur.com/Kxkihds.png",
-      "logo": "https://i.imgur.com/Kxkihds.png"
+      "logo": "https://i.imgur.com/Kxkihds.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr-tgmures",
@@ -166,7 +179,8 @@
         "defaultVideoId": "rotv:tvr-tgmures"
       },
       "poster": "https://i.imgur.com/9Hptdqj.png",
-      "logo": "https://i.imgur.com/9Hptdqj.png"
+      "logo": "https://i.imgur.com/9Hptdqj.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:tvr-timisoara",
@@ -178,7 +192,8 @@
         "defaultVideoId": "rotv:tvr-timisoara"
       },
       "poster": "https://i.imgur.com/0x6Edei.png",
-      "logo": "https://i.imgur.com/0x6Edei.png"
+      "logo": "https://i.imgur.com/0x6Edei.png",
+      "posterShape": "landscape"
     }
   ]
 }

@@ -10,7 +10,8 @@
         "defaultVideoId": "rotv:tvr-info"
       },
       "poster": "https://i.imgur.com/7oE7ThR.png",
-      "logo": "https://i.imgur.com/7oE7ThR.png"
+      "logo": "https://i.imgur.com/7oE7ThR.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:digi24",
@@ -22,7 +23,8 @@
         "defaultVideoId": "rotv:digi24"
       },
       "poster": "https://i.imgur.com/qmRnD0M.png",
-      "logo": "https://i.imgur.com/qmRnD0M.png"
+      "logo": "https://i.imgur.com/qmRnD0M.png",
+      "posterShape": "landscape"
     },
     {
       "id": "rotv:aleph-news",
@@ -34,7 +36,8 @@
         "defaultVideoId": "rotv:aleph-news"
       },
       "poster": "https://i.imgur.com/qPRQZMI.png",
-      "logo": "https://i.imgur.com/qPRQZMI.png"
+      "logo": "https://i.imgur.com/qPRQZMI.png",
+      "posterShape": "landscape"
     }
   ]
 }
