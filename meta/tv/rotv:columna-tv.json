@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:columna-tv",
+    "type": "tv",
+    "name": "Columna TV",
+    "description": "Columna TV live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:columna-tv"
+    },
+    "poster": "https://i.imgur.com/C5dIgsc.png",
+    "background": "https://i.imgur.com/C5dIgsc.png",
+    "logo": "https://i.imgur.com/C5dIgsc.png"
+  }
+}
