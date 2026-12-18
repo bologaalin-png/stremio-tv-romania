@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Live",
+      "title": "TV1 Satu Mare live",
+      "url": "https://netstreaming.eu/tv1.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

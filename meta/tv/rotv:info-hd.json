@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:info-hd",
+    "type": "tv",
+    "name": "Info HD",
+    "description": "Info HD live",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:info-hd"
+    },
+    "poster": "https://static.wikia.nocookie.net/logopedia/images/e/ec/Info_TV_Deva.png/revision/latest?cb=20241109152015",
+    "background": "https://static.wikia.nocookie.net/logopedia/images/e/ec/Info_TV_Deva.png/revision/latest?cb=20241109152015",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/e/ec/Info_TV_Deva.png/revision/latest?cb=20241109152015"
+  }
+}

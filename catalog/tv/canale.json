@@ -131,6 +131,19 @@
       "posterShape": "landscape"
     },
     {
+      "id": "rotv:info-hd",
+      "type": "tv",
+      "name": "Info HD",
+      "description": "Info HD live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:info-hd"
+      },
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/e/ec/Info_TV_Deva.png/revision/latest?cb=20241109152015",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/e/ec/Info_TV_Deva.png/revision/latest?cb=20241109152015"
+    },
+    {
       "id": "rotv:job-tv",
       "type": "tv",
       "name": "JOB TV",
@@ -196,6 +209,19 @@
       "logo": "https://i.imgur.com/2RxQNm6.png"
     },
     {
+      "id": "rotv:republika-news",
+      "type": "tv",
+      "name": "Republika News TV",
+      "description": "Republika News TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:republika-news"
+      },
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/0/01/RepublikaNewsTVPloie%C8%99ti.svg/revision/latest?cb=20250125132926",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/01/RepublikaNewsTVPloie%C8%99ti.svg/revision/latest?cb=20250125132926"
+    },
+    {
       "id": "rotv:rock-tv",
       "type": "tv",
       "name": "Rock TV",
@@ -233,6 +259,19 @@
       },
       "poster": "https://i.imgur.com/CheqyWH.png",
       "logo": "https://i.imgur.com/CheqyWH.png"
+    },
+    {
+      "id": "rotv:tv1-sm",
+      "type": "tv",
+      "name": "TV1 Satu Mare",
+      "description": "TV1 Satu Mare live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tv1-sm"
+      },
+      "poster": "https://tv1sm.ro/uploads/logo/logo_6725d98a792221-79839652.jpg",
+      "logo": "https://tv1sm.ro/uploads/logo/logo_6725d98a792221-79839652.jpg"
     },
     {
       "id": "rotv:tvr1",

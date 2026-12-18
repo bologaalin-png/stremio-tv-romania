@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Live",
+      "title": "Republika News TV live",
+      "url": "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}
