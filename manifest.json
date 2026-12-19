@@ -1,8 +1,8 @@
 {
   "id": "ro.bologa.tv-oficial",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "name": "TV România Oficial",
-  "description": "Canale TV românești gratuite și oficiale: TVR, știri, sport, regionale, muzică",
+  "description": "Canale TV românești gratuite și oficiale: TVR, știri, sport, regionale, muzică, credință",
   "resources": [
     "catalog",
     "meta",
@@ -44,6 +44,11 @@
       "type": "tv",
       "id": "muzica",
       "name": "Muzică"
+    },
+    {
+      "type": "tv",
+      "id": "credinta",
+      "name": "Credință"
     }
   ]
 }

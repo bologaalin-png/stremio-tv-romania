@@ -1,6 +1,17 @@
 {
   "metas": [
     {
+      "id": "rotv:atomic-academy",
+      "type": "tv",
+      "name": "Atomic Academy TV",
+      "description": "Atomic Academy TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:atomic-academy"
+      }
+    },
+    {
       "id": "rotv:atomic-tv",
       "type": "tv",
       "name": "Atomic TV",

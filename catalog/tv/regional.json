@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "rotv:antena3-suceava",
+      "type": "tv",
+      "name": "Antena 3 Suceava",
+      "description": "Antena 3 Suceava live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:antena3-suceava"
+      },
+      "poster": "https://antena3suceava.ro/static/images/antena3-suceava.jpg",
+      "logo": "https://antena3suceava.ro/static/images/antena3-suceava.jpg"
+    },
+    {
       "id": "rotv:bihor-tv",
       "type": "tv",
       "name": "Bihor TV",
@@ -38,6 +51,17 @@
       },
       "poster": "https://static.wikia.nocookie.net/logopedia/images/e/ec/Info_TV_Deva.png/revision/latest?cb=20241109152015",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/e/ec/Info_TV_Deva.png/revision/latest?cb=20241109152015"
+    },
+    {
+      "id": "rotv:tv-plus-regional",
+      "type": "tv",
+      "name": "TV Plus Regional",
+      "description": "TV Plus Regional live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tv-plus-regional"
+      }
     },
     {
       "id": "rotv:tv1-sm",
@@ -103,19 +127,6 @@
       }
     },
     {
-      "id": "rotv:tvr-timisoara",
-      "type": "tv",
-      "name": "TVR Timișoara",
-      "description": "TVR Timișoara live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-timisoara"
-      },
-      "poster": "https://i.imgur.com/0x6Edei.png",
-      "logo": "https://i.imgur.com/0x6Edei.png",
-      "posterShape": "landscape"
-    },
-    {
       "id": "rotv:tvr-tgmures",
       "type": "tv",
       "name": "TVR Târgu Mureș",
@@ -126,6 +137,19 @@
       },
       "poster": "https://i.imgur.com/9Hptdqj.png",
       "logo": "https://i.imgur.com/9Hptdqj.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-timisoara",
+      "type": "tv",
+      "name": "TVR Timișoara",
+      "description": "TVR Timișoara live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-timisoara"
+      },
+      "poster": "https://i.imgur.com/0x6Edei.png",
+      "logo": "https://i.imgur.com/0x6Edei.png",
       "posterShape": "landscape"
     }
   ]

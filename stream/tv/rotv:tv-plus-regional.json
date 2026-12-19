@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Live",
+      "title": "TV Plus Regional live",
+      "url": "https://stream.televiziuneaplus.ro/testing/pl5/playlist/ram/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

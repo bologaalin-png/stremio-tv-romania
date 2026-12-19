@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "rotv:tv-plus-regional",
+    "type": "tv",
+    "name": "TV Plus Regional",
+    "description": "TV Plus Regional live",
+    "posterShape": "landscape",
+    "genres": [
+      "Regional",
+      "Știri"
+    ],
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:tv-plus-regional"
+    }
+  }
+}

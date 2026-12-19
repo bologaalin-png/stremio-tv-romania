@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "rotv:nasul-tv",
+    "type": "tv",
+    "name": "Nașul TV",
+    "description": "Nașul TV live",
+    "posterShape": "landscape",
+    "genres": [
+      "Știri"
+    ],
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:nasul-tv"
+    },
+    "poster": "https://www.nasul.tv/wp-content/uploads/logo.png",
+    "background": "https://www.nasul.tv/wp-content/uploads/logo.png",
+    "logo": "https://www.nasul.tv/wp-content/uploads/logo.png"
+  }
+}

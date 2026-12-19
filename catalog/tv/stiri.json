@@ -27,6 +27,19 @@
       "posterShape": "landscape"
     },
     {
+      "id": "rotv:antena3-suceava",
+      "type": "tv",
+      "name": "Antena 3 Suceava",
+      "description": "Antena 3 Suceava live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:antena3-suceava"
+      },
+      "poster": "https://antena3suceava.ro/static/images/antena3-suceava.jpg",
+      "logo": "https://antena3suceava.ro/static/images/antena3-suceava.jpg"
+    },
+    {
       "id": "rotv:digi24",
       "type": "tv",
       "name": "Digi 24",
@@ -40,6 +53,19 @@
       "posterShape": "landscape"
     },
     {
+      "id": "rotv:nasul-tv",
+      "type": "tv",
+      "name": "Nașul TV",
+      "description": "Nașul TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:nasul-tv"
+      },
+      "poster": "https://www.nasul.tv/wp-content/uploads/logo.png",
+      "logo": "https://www.nasul.tv/wp-content/uploads/logo.png"
+    },
+    {
       "id": "rotv:republika-news",
       "type": "tv",
       "name": "Republika News TV",
@@ -51,6 +77,17 @@
       },
       "poster": "https://static.wikia.nocookie.net/logopedia/images/0/01/RepublikaNewsTVPloie%C8%99ti.svg/revision/latest?cb=20250125132926",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/0/01/RepublikaNewsTVPloie%C8%99ti.svg/revision/latest?cb=20250125132926"
+    },
+    {
+      "id": "rotv:tv-plus-regional",
+      "type": "tv",
+      "name": "TV Plus Regional",
+      "description": "TV Plus Regional live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tv-plus-regional"
+      }
     },
     {
       "id": "rotv:tvr-info",

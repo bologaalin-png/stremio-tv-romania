@@ -53,6 +53,19 @@
       "posterShape": "landscape"
     },
     {
+      "id": "rotv:alfa-omega-tv",
+      "type": "tv",
+      "name": "Alfa Omega TV",
+      "description": "Alfa Omega TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:alfa-omega-tv"
+      },
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/e/e3/Aotv_logo_svg.svg/revision/latest/scale-to-width-down/512",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/e/e3/Aotv_logo_svg.svg/revision/latest/scale-to-width-down/512"
+    },
+    {
       "id": "rotv:angelus-tv",
       "type": "tv",
       "name": "Angelus TV",
@@ -66,6 +79,19 @@
       "logo": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512"
     },
     {
+      "id": "rotv:antena3-suceava",
+      "type": "tv",
+      "name": "Antena 3 Suceava",
+      "description": "Antena 3 Suceava live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:antena3-suceava"
+      },
+      "poster": "https://antena3suceava.ro/static/images/antena3-suceava.jpg",
+      "logo": "https://antena3suceava.ro/static/images/antena3-suceava.jpg"
+    },
+    {
       "id": "rotv:as-tv",
       "type": "tv",
       "name": "AS TV",
@@ -77,6 +103,17 @@
       },
       "poster": "https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320"
+    },
+    {
+      "id": "rotv:atomic-academy",
+      "type": "tv",
+      "name": "Atomic Academy TV",
+      "description": "Atomic Academy TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:atomic-academy"
+      }
     },
     {
       "id": "rotv:atomic-tv",
@@ -222,6 +259,19 @@
       "logo": "https://i.imgur.com/2RxQNm6.png"
     },
     {
+      "id": "rotv:nasul-tv",
+      "type": "tv",
+      "name": "Nașul TV",
+      "description": "Nașul TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:nasul-tv"
+      },
+      "poster": "https://www.nasul.tv/wp-content/uploads/logo.png",
+      "logo": "https://www.nasul.tv/wp-content/uploads/logo.png"
+    },
+    {
       "id": "rotv:republika-news",
       "type": "tv",
       "name": "Republika News TV",
@@ -274,6 +324,19 @@
       "logo": "https://i.imgur.com/3QUH7WS.png"
     },
     {
+      "id": "rotv:speranta-tv",
+      "type": "tv",
+      "name": "Speranța TV",
+      "description": "Speranța TV live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:speranta-tv"
+      },
+      "poster": "https://www.sperantatv.ro/wp-content/uploads/2023/06/Speranta-tv-logo.png",
+      "logo": "https://www.sperantatv.ro/wp-content/uploads/2023/06/Speranta-tv-logo.png"
+    },
+    {
       "id": "rotv:tele7abc",
       "type": "tv",
       "name": "Tele7ABC",
@@ -311,6 +374,17 @@
       },
       "poster": "https://tequilamusic.net/imagini/tv-logo.png",
       "logo": "https://tequilamusic.net/imagini/tv-logo.png"
+    },
+    {
+      "id": "rotv:tv-plus-regional",
+      "type": "tv",
+      "name": "TV Plus Regional",
+      "description": "TV Plus Regional live",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tv-plus-regional"
+      }
     },
     {
       "id": "rotv:tv1-sm",
@@ -480,19 +554,6 @@
       "posterShape": "landscape"
     },
     {
-      "id": "rotv:tvr-timisoara",
-      "type": "tv",
-      "name": "TVR Timișoara",
-      "description": "TVR Timișoara live",
-      "behaviorHints": {
-        "isLive": true,
-        "defaultVideoId": "rotv:tvr-timisoara"
-      },
-      "poster": "https://i.imgur.com/0x6Edei.png",
-      "logo": "https://i.imgur.com/0x6Edei.png",
-      "posterShape": "landscape"
-    },
-    {
       "id": "rotv:tvr-tgmures",
       "type": "tv",
       "name": "TVR Târgu Mureș",
@@ -503,6 +564,19 @@
       },
       "poster": "https://i.imgur.com/9Hptdqj.png",
       "logo": "https://i.imgur.com/9Hptdqj.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "rotv:tvr-timisoara",
+      "type": "tv",
+      "name": "TVR Timișoara",
+      "description": "TVR Timișoara live",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "rotv:tvr-timisoara"
+      },
+      "poster": "https://i.imgur.com/0x6Edei.png",
+      "logo": "https://i.imgur.com/0x6Edei.png",
       "posterShape": "landscape"
     },
     {

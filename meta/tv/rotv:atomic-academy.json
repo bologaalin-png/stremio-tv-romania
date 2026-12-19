@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "rotv:atomic-academy",
+    "type": "tv",
+    "name": "Atomic Academy TV",
+    "description": "Atomic Academy TV live",
+    "posterShape": "landscape",
+    "genres": [
+      "Muzică"
+    ],
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:atomic-academy"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "rotv:speranta-tv",
+    "type": "tv",
+    "name": "Speranța TV",
+    "description": "Speranța TV live",
+    "posterShape": "landscape",
+    "genres": [
+      "Credință"
+    ],
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:speranta-tv"
+    },
+    "poster": "https://www.sperantatv.ro/wp-content/uploads/2023/06/Speranta-tv-logo.png",
+    "background": "https://www.sperantatv.ro/wp-content/uploads/2023/06/Speranta-tv-logo.png",
+    "logo": "https://www.sperantatv.ro/wp-content/uploads/2023/06/Speranta-tv-logo.png"
+  }
+}

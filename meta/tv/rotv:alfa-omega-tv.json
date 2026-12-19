@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "id": "rotv:alfa-omega-tv",
+    "type": "tv",
+    "name": "Alfa Omega TV",
+    "description": "Alfa Omega TV live",
+    "posterShape": "landscape",
+    "genres": [
+      "Credință"
+    ],
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:alfa-omega-tv"
+    },
+    "poster": "https://static.wikia.nocookie.net/logopedia/images/e/e3/Aotv_logo_svg.svg/revision/latest/scale-to-width-down/512",
+    "background": "https://static.wikia.nocookie.net/logopedia/images/e/e3/Aotv_logo_svg.svg/revision/latest/scale-to-width-down/512",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/e/e3/Aotv_logo_svg.svg/revision/latest/scale-to-width-down/512"
+  }
+}

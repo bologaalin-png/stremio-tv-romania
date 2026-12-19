@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "id": "rotv:antena3-suceava",
+    "type": "tv",
+    "name": "Antena 3 Suceava",
+    "description": "Antena 3 Suceava live",
+    "posterShape": "landscape",
+    "genres": [
+      "Știri",
+      "Regional"
+    ],
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "rotv:antena3-suceava"
+    },
+    "poster": "https://antena3suceava.ro/static/images/antena3-suceava.jpg",
+    "background": "https://antena3suceava.ro/static/images/antena3-suceava.jpg",
+    "logo": "https://antena3suceava.ro/static/images/antena3-suceava.jpg"
+  }
+}
