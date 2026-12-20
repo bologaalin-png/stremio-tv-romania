@@ -172,7 +172,8 @@ async function torrentMetadata(downloadLink) {
       else trackers.push(toBuffer(tier).toString());
     }
   }
-  return { infoHash, trackers: [...new Set(trackers)].filter(x => x.startsWith("http://") || x.startsWith("https://") || x.startsWith("udp://")) };
+  const privateFlag = decoded.info.private === 1 || toBuffer(decoded.info.private).toString() === "1";
+  return { infoHash, trackers: [...new Set(trackers)].filter(x => x.startsWith("http://") || x.startsWith("https://") || x.startsWith("udp://")), privateFlag };
 }
 
 app.get("/addon/:token/stream/:type/:id.json", requireAddonToken, async (req, res) => {
@@ -194,6 +195,7 @@ app.get("/addon/:token/stream/:type/:id.json", requireAddonToken, async (req, re
     console.log(`Filelist search: type=${type}, queryType=${imdb ? "imdb" : "name"}, results=${rows.length}`);
 
     const streams = [];
+    let privateCount = 0;
     for (const row of rows.slice(0, 8)) {
       try {
         const meta = await torrentMetadata(row.download_link);
@@ -201,7 +203,8 @@ app.get("/addon/:token/stream/:type/:id.json", requireAddonToken, async (req, re
           console.log("Torrent metadata: missing infoHash");
           continue;
         }
-        console.log(`Torrent metadata: OK, trackers=${meta.trackers.length}`);
+        if (meta.privateFlag) privateCount++;
+        console.log(`Torrent metadata: OK, privateFlag=${meta.privateFlag ? 1 : 0}, trackers=${meta.trackers.length}`);
         streams.push({
           name: `Filelist · ${row.freeleech ? "Freeleech · " : ""}${row.name || "Torrent"}`,
           description: `${row.size || ""} bytes · seeders: ${row.seeders ?? "?"} · leechers: ${row.leechers ?? "?"}`,
@@ -214,7 +217,7 @@ app.get("/addon/:token/stream/:type/:id.json", requireAddonToken, async (req, re
       }
     }
     CACHE.set(cacheKey, { at: Date.now(), streams });
-    console.log(`Stremio response: streams=${streams.length}`);
+    console.log(`Stremio response: streams=${streams.length}, privateTorrents=${privateCount}`);
     res.json({ streams });
   } catch (e) {
     console.error("Addon request failed:", e.message);
