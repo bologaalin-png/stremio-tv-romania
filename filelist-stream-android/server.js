@@ -138,9 +138,12 @@ app.get("/stream/:type/:id.json", async (req, res) => {
     const cached = CACHE.get(cacheKey);
     if (cached && Date.now() - cached.at < CACHE_MS) return res.json({ streams: cached.streams });
 
-    const imdb = /^tt\d+$/i.test(id) ? id : null;
+    const parts = id.split(":");
+    const imdb = /^tt\d+$/i.test(parts[0]) ? parts[0] : null;
+    const season = type === "series" && /^\d+$/.test(parts[1] || "") ? Number(parts[1]) : undefined;
+    const episode = type === "series" && /^\d+$/.test(parts[2] || "") ? Number(parts[2]) : undefined;
     const rows = imdb
-      ? await filelistSearch(imdb, "imdb")
+      ? await filelistSearch(imdb, "imdb", season, episode)
       : await filelistSearch(id, "name");
 
     const streams = [];
