@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: filelist-stream-engine
+    runtime: docker
+    plan: starter
+    dockerContext: ./filelist-stream-android
+    dockerfilePath: ./filelist-stream-android/Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: FILELIST_USERNAME
+        sync: false
+      - key: FILELIST_PASSKEY
+        sync: false
+      - key: ADDON_TOKEN
+        sync: false
+      - key: ARIA2_SECRET
+        generateValue: true
+      - key: PUBLIC_URL
+        sync: false
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: filelist-torrent-data
+      mountPath: /var/data
+      sizeGB: 20
