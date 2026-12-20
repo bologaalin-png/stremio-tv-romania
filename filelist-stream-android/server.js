@@ -1,0 +1,173 @@
+const express = require("express");
+const fs = require("fs");
+const path = require("path");
+const crypto = require("crypto");
+const bencode = require("bencode");
+
+const app = express();
+app.disable("x-powered-by");
+app.use(express.urlencoded({ extended: false, limit: "16kb" }));
+app.use(express.json({ limit: "16kb" }));
+
+const PORT = Number(process.env.PORT || 7000);
+const CONFIG_PATH = path.join(__dirname, "config.json");
+const API = "https://filelist.io/api.php";
+const CACHE = new Map();
+const CACHE_MS = 60 * 1000;
+
+function readConfig() {
+  try { return JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8")); }
+  catch { return null; }
+}
+function html(message = "") {
+  return `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Filelist Stream setup</title><style>
+  body{font:16px system-ui;max-width:520px;margin:32px auto;padding:0 16px;background:#10141c;color:#f4f6fb}
+  input,button{box-sizing:border-box;width:100%;padding:13px;margin:8px 0;border-radius:8px;border:1px solid #485267}
+  input{background:#1b2330;color:white}button{background:#5b8cff;color:white;font-weight:700}
+  .note{color:#bac5d8;font-size:14px;line-height:1.5}.msg{color:#9fe2b0}
+  </style></head><body><h2>Filelist Stream</h2>
+  <p>Setările rămân local pe telefon, în folderul addonului. Nu introduce datele pe un site terț.</p>
+  <form method="post" action="/save">
+  <label>Username Filelist</label><input name="username" autocomplete="username" required>
+  <label>Passkey Filelist</label><input name="passkey" type="password" autocomplete="off" required>
+  <button type="submit">Salvează local</button></form>
+  <p class="msg">${message}</p>
+  <p class="note">Folosește numai materiale pentru care ai drept de acces și redare. Oprește serverul când nu folosești Stremio.</p>
+  <p><a style="color:#9bbaff" href="/manifest.json">Deschide manifestul addonului</a></p></body></html>`;
+}
+
+app.get("/", (_req, res) => res.redirect("/configure"));
+app.get("/configure", (_req, res) => res.type("html").send(html()));
+app.post("/save", (req, res) => {
+  const username = String(req.body.username || "").trim();
+  const passkey = String(req.body.passkey || "").trim();
+  if (!username || !passkey || username.length > 100 || passkey.length > 200) {
+    return res.status(400).type("html").send(html("Date invalide."));
+  }
+  fs.writeFileSync(CONFIG_PATH, JSON.stringify({ username, passkey }), { mode: 0o600 });
+  res.type("html").send(html("Datele au fost salvate pe telefon. Poți instala addonul din Stremio."));
+});
+
+app.get("/manifest.json", (_req, res) => {
+  res.set("Access-Control-Allow-Origin", "*").json({
+    id: "local.filelist.stream.android",
+    version: "0.1.0",
+    name: "Filelist Stream (local)",
+    description: "Căutare în contul Filelist și surse torrent pentru redare progresivă în Stremio.",
+    resources: ["stream"],
+    types: ["movie", "series"],
+    idPrefixes: ["tt"],
+    behaviorHints: { configurable: true }
+  });
+});
+
+app.options("*", (_req, res) => res.set("Access-Control-Allow-Origin", "*").sendStatus(204));
+
+function sendError(res, code, message) {
+  res.set("Access-Control-Allow-Origin", "*").status(code).json({ streams: [], error: message });
+}
+
+async function filelistSearch(query, type) {
+  const cfg = readConfig();
+  if (!cfg) throw new Error("Configurează mai întâi contul la http://127.0.0.1:7000/configure");
+  const url = new URL(API);
+  url.searchParams.set("username", cfg.username);
+  url.searchParams.set("passkey", cfg.passkey);
+  url.searchParams.set("action", "search-torrents");
+  url.searchParams.set("type", type);
+  url.searchParams.set("query", query);
+  url.searchParams.set("output", "json");
+
+  const response = await fetch(url, { headers: { "User-Agent": "FilelistStream-local-addon/0.1" } });
+  if (!response.ok) throw new Error(`Filelist API HTTP ${response.status}`);
+  const body = await response.text();
+  let data;
+  try { data = JSON.parse(body); } catch { throw new Error("Răspuns Filelist neașteptat; verifică API-ul și datele contului."); }
+  if (!Array.isArray(data)) {
+    if (data && (data.error || data.message)) throw new Error(String(data.error || data.message));
+    return [];
+  }
+  return data;
+}
+
+function toBuffer(value) {
+  if (Buffer.isBuffer(value)) return value;
+  if (value instanceof Uint8Array) return Buffer.from(value);
+  return Buffer.from(String(value || ""));
+}
+
+async function torrentMetadata(downloadLink) {
+  if (!downloadLink) throw new Error("Rezultatul nu conține download_link.");
+  const cfg = readConfig();
+  const u = new URL(downloadLink, "https://filelist.io");
+  // Credentials are sent only to Filelist domains; reject unexpected hosts.
+  if (!/(^|\\.)filelist\\.(io|ro)$/i.test(u.hostname)) throw new Error("Link de torrent dintr-un domeniu neașteptat.");
+  const response = await fetch(u, {
+    headers: {
+      "User-Agent": "FilelistStream-local-addon/0.1",
+      "Authorization": "Basic " + Buffer.from(`${cfg.username}:${cfg.passkey}`).toString("base64")
+    },
+    redirect: "follow"
+  });
+  if (!response.ok) throw new Error(`Nu am putut obține metadatele torrentului (HTTP ${response.status}).`);
+  const bytes = Buffer.from(await response.arrayBuffer());
+  if (bytes.length > 5 * 1024 * 1024) throw new Error("Fișierul de metadate este neobișnuit de mare; refuzat.");
+  const decoded = bencode.decode(bytes);
+  if (!decoded || !decoded.info) throw new Error("Metadate torrent invalide.");
+  const infoHash = crypto.createHash("sha1").update(bencode.encode(decoded.info)).digest("hex");
+  const trackers = [];
+  if (decoded.announce) trackers.push(toBuffer(decoded.announce).toString());
+  if (Array.isArray(decoded["announce-list"])) {
+    for (const tier of decoded["announce-list"]) {
+      if (Array.isArray(tier)) for (const t of tier) trackers.push(toBuffer(t).toString());
+      else trackers.push(toBuffer(tier).toString());
+    }
+  }
+  return { infoHash, trackers: [...new Set(trackers)].filter(x => /^https?:\\/\\/|^udp:\\/\\//i.test(x)) };
+}
+
+app.get("/stream/:type/:id.json", async (req, res) => {
+  res.set("Access-Control-Allow-Origin", "*");
+  try {
+    const { type, id } = req.params;
+    if (!["movie", "series"].includes(type)) return sendError(res, 400, "Tip neacceptat.");
+    const cacheKey = `${type}:${id}`;
+    const cached = CACHE.get(cacheKey);
+    if (cached && Date.now() - cached.at < CACHE_MS) return res.json({ streams: cached.streams });
+
+    const imdb = /^tt\\d+$/i.test(id) ? id : null;
+    const rows = imdb
+      ? await filelistSearch(imdb, "imdb")
+      : await filelistSearch(id, "name");
+
+    const streams = [];
+    for (const row of rows.slice(0, 8)) {
+      try {
+        const meta = await torrentMetadata(row.download_link);
+        if (!meta.infoHash) continue;
+        streams.push({
+          name: `Filelist · ${row.freeleech ? "Freeleech · " : ""}${row.name || "Torrent"}`,
+          description: `${row.size || ""} bytes · seeders: ${row.seeders ?? "?"} · leechers: ${row.leechers ?? "?"}`,
+          infoHash: meta.infoHash,
+          sources: meta.trackers.map(t => `tracker:${t}`),
+          behaviorHints: { bingeGroup: "filelist-stream" }
+        });
+      } catch (e) {
+        // Skip a malformed/unavailable result; never log credentials or passkey URLs.
+        console.error("Torrent metadata skipped:", e.message);
+      }
+    }
+    CACHE.set(cacheKey, { at: Date.now(), streams });
+    res.json({ streams });
+  } catch (e) {
+    console.error("Addon request failed:", e.message);
+    res.status(200).json({ streams: [] });
+  }
+});
+
+app.listen(PORT, "127.0.0.1", () => {
+  console.log(`Filelist Stream running locally at http://127.0.0.1:${PORT}`);
+  console.log(`Configure: http://127.0.0.1:${PORT}/configure`);
+  console.log("Keep Termux open while using Stremio. Stop with Ctrl+C.");
+});
