@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: filelist-stream-android
+    runtime: node
+    plan: free
+    rootDir: filelist-stream-android
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: FILELIST_USERNAME
+        sync: false
+      - key: FILELIST_PASSKEY
+        sync: false
+      - key: ADDON_TOKEN
+        sync: false
