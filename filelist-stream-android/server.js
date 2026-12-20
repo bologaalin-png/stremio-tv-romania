@@ -191,12 +191,17 @@ app.get("/addon/:token/stream/:type/:id.json", requireAddonToken, async (req, re
     const rows = imdb
       ? await filelistSearch(imdb, "imdb", season, episode)
       : await filelistSearch(id, "name");
+    console.log(`Filelist search: type=${type}, queryType=${imdb ? "imdb" : "name"}, results=${rows.length}`);
 
     const streams = [];
     for (const row of rows.slice(0, 8)) {
       try {
         const meta = await torrentMetadata(row.download_link);
-        if (!meta.infoHash) continue;
+        if (!meta.infoHash) {
+          console.log("Torrent metadata: missing infoHash");
+          continue;
+        }
+        console.log(`Torrent metadata: OK, trackers=${meta.trackers.length}`);
         streams.push({
           name: `Filelist · ${row.freeleech ? "Freeleech · " : ""}${row.name || "Torrent"}`,
           description: `${row.size || ""} bytes · seeders: ${row.seeders ?? "?"} · leechers: ${row.leechers ?? "?"}`,
@@ -209,6 +214,7 @@ app.get("/addon/:token/stream/:type/:id.json", requireAddonToken, async (req, re
       }
     }
     CACHE.set(cacheKey, { at: Date.now(), streams });
+    console.log(`Stremio response: streams=${streams.length}`);
     res.json({ streams });
   } catch (e) {
     console.error("Addon request failed:", e.message);
