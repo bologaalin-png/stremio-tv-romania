@@ -12,7 +12,7 @@ app.use(express.json({ limit: "16kb" }));
 // Log HTTP requests without exposing addon tokens, query strings, or credentials.
 app.use((req, res, next) => {
   const startedAt = Date.now();
-  const safePath = req.path.replace(/^\\/addon\\/[^/]+/, "/addon/[redacted]");
+  const safePath = req.path.replace(/^\/addon\/[^/]+/, "/addon/[redacted]");
   res.on("finish", () => {
     console.log(`HTTP ${req.method} ${safePath} -> ${res.statusCode} (${Date.now() - startedAt}ms)`);
   });
@@ -145,7 +145,7 @@ async function torrentMetadata(downloadLink) {
     redirect: "follow"
   });
   const finalHost = new URL(response.url || u.href).hostname;
-  if (!/(^|\.)filelist\.(io|ro)$/i.test(finalHost)) throw new Error("Redirecționare către un domeniu nepermis.");
+  if (!/(^|\.)filelist\.(io|ro)$/i.test(finalHost)) throw new Error(`Redirecționare către domeniul ${finalHost}, nepermis momentan.`);
   if (!response.ok) throw new Error(`Nu am putut obține metadatele torrentului (HTTP ${response.status}).`);
   const bytes = Buffer.from(await response.arrayBuffer());
   if (bytes.length > 5 * 1024 * 1024) throw new Error("Fișierul de metadate este neobișnuit de mare; refuzat.");
