@@ -9,6 +9,16 @@ app.disable("x-powered-by");
 app.use(express.urlencoded({ extended: false, limit: "16kb" }));
 app.use(express.json({ limit: "16kb" }));
 
+// Log HTTP requests without exposing addon tokens, query strings, or credentials.
+app.use((req, res, next) => {
+  const startedAt = Date.now();
+  const safePath = req.path.replace(/^\\/addon\\/[^/]+/, "/addon/[redacted]");
+  res.on("finish", () => {
+    console.log(`HTTP ${req.method} ${safePath} -> ${res.statusCode} (${Date.now() - startedAt}ms)`);
+  });
+  next();
+});
+
 const PORT = Number(process.env.PORT || 7000);
 const HOST = process.env.HOST || "0.0.0.0";
 const ADDON_TOKEN = process.env.ADDON_TOKEN || "";
