@@ -68,7 +68,7 @@ function sendError(res, code, message) {
   res.set("Access-Control-Allow-Origin", "*").status(code).json({ streams: [], error: message });
 }
 
-async function filelistSearch(query, type) {
+async function filelistSearch(query, type, season, episode) {
   const cfg = readConfig();
   if (!cfg) throw new Error("Configurează mai întâi contul la http://127.0.0.1:7000/configure");
   const url = new URL(API);
@@ -77,6 +77,8 @@ async function filelistSearch(query, type) {
   url.searchParams.set("action", "search-torrents");
   url.searchParams.set("type", type);
   url.searchParams.set("query", query);
+  if (season !== undefined) url.searchParams.set("season", String(season));
+  if (episode !== undefined) url.searchParams.set("episode", String(episode));
   url.searchParams.set("output", "json");
 
   const response = await fetch(url, { headers: { "User-Agent": "FilelistStream-local-addon/0.1" } });
