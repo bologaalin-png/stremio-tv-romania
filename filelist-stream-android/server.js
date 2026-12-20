@@ -12,7 +12,7 @@ app.use(express.json({ limit: "16kb" }));
 // Log HTTP requests without exposing addon tokens, query strings, or credentials.
 app.use((req, res, next) => {
   const startedAt = Date.now();
-  const safePath = req.path.replace(/^\\/addon\\/[^/]+/, "/addon/[redacted]");
+  const safePath = req.path.startsWith("/addon/") ? "/addon/[redacted]" + req.path.slice(req.path.indexOf("/", 7)) : req.path;
   res.on("finish", () => {
     console.log(`HTTP ${req.method} ${safePath} -> ${res.statusCode} (${Date.now() - startedAt}ms)`);
   });
@@ -26,6 +26,10 @@ const CONFIG_PATH = path.join(__dirname, "config.json");
 const API = "https://filelist.io/api.php";
 const CACHE = new Map();
 const CACHE_MS = 60 * 1000;
+
+function isFilelistHost(host) {
+  return host === "filelist.io" || host === "filelist.ro" || host.endsWith(".filelist.io") || host.endsWith(".filelist.ro");
+}
 
 function readConfig() {
   const username = process.env.FILELIST_USERNAME;
@@ -144,7 +148,7 @@ async function torrentMetadata(downloadLink) {
   const cfg = readConfig();
   const u = new URL(downloadLink, "https://filelist.io");
   // Credentials are sent only to Filelist domains; reject unexpected hosts.
-  if (!/(^|\\.)filelist\\.(io|ro)$/i.test(u.hostname)) throw new Error("Link de torrent dintr-un domeniu neașteptat.");
+  if (!isFilelistHost(u.hostname)) throw new Error("Link de torrent dintr-un domeniu neașteptat.");
   const response = await fetch(u, {
     headers: {
       "User-Agent": "FilelistStream-local-addon/0.1",
@@ -153,7 +157,7 @@ async function torrentMetadata(downloadLink) {
     redirect: "follow"
   });
   const finalHost = new URL(response.url || u.href).hostname;
-  if (!/(^|\\.)filelist\\.(io|ro)$/i.test(finalHost)) throw new Error(`Redirecționare către domeniul ${finalHost}, nepermis momentan.`);
+  if (!isFilelistHost(finalHost)) throw new Error(`Redirecționare către domeniul ${finalHost}, nepermis momentan.`);
   if (!response.ok) throw new Error(`Nu am putut obține metadatele torrentului (HTTP ${response.status}).`);
   const bytes = Buffer.from(await response.arrayBuffer());
   if (bytes.length > 5 * 1024 * 1024) throw new Error("Fișierul de metadate este neobișnuit de mare; refuzat.");
@@ -168,7 +172,7 @@ async function torrentMetadata(downloadLink) {
       else trackers.push(toBuffer(tier).toString());
     }
   }
-  return { infoHash, trackers: [...new Set(trackers)].filter(x => /^https?:\\/\\/|^udp:\\/\\//i.test(x)) };
+  return { infoHash, trackers: [...new Set(trackers)].filter(x => x.startsWith("http://") || x.startsWith("https://") || x.startsWith("udp://")) };
 }
 
 app.get("/addon/:token/stream/:type/:id.json", requireAddonToken, async (req, res) => {
@@ -181,9 +185,9 @@ app.get("/addon/:token/stream/:type/:id.json", requireAddonToken, async (req, re
     if (cached && Date.now() - cached.at < CACHE_MS) return res.json({ streams: cached.streams });
 
     const parts = id.split(":");
-    const imdb = /^tt\\d+$/i.test(parts[0]) ? parts[0] : null;
-    const season = type === "series" && /^\\d+$/.test(parts[1] || "") ? Number(parts[1]) : undefined;
-    const episode = type === "series" && /^\\d+$/.test(parts[2] || "") ? Number(parts[2]) : undefined;
+    const imdb = parts[0].startsWith("tt") && /^[0-9]+$/i.test(parts[0].slice(2)) ? parts[0] : null;
+    const season = type === "series" && /^[0-9]+$/.test(parts[1] || "") ? Number(parts[1]) : undefined;
+    const episode = type === "series" && /^[0-9]+$/.test(parts[2] || "") ? Number(parts[2]) : undefined;
     const rows = imdb
       ? await filelistSearch(imdb, "imdb", season, episode)
       : await filelistSearch(id, "name");
