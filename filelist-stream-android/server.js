@@ -73,8 +73,8 @@ app.post("/save", (req, res) => {
 
 app.get("/addon/:token/manifest.json", requireAddonToken, (_req, res) => {
   res.set("Access-Control-Allow-Origin", "*").json({
-    id: "local.filelist.stream.android",
-    version: "0.1.0",
+    id: "community.filelist.stream",
+    version: "0.2.0",
     name: "Filelist Stream",
     description: "Căutare privată în contul Filelist și surse torrent pentru Stremio.",
     resources: ["stream"],
