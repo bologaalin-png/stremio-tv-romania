@@ -102,7 +102,7 @@ async function torrentMetadata(downloadLink) {
   const cfg = readConfig();
   const u = new URL(downloadLink, "https://filelist.io");
   // Credentials are sent only to Filelist domains; reject unexpected hosts.
-  if (!/(^|\\.)filelist\\.(io|ro)$/i.test(u.hostname)) throw new Error("Link de torrent dintr-un domeniu neașteptat.");
+  if (!/(^|\.)filelist\.(io|ro)$/i.test(u.hostname)) throw new Error("Link de torrent dintr-un domeniu neașteptat.");
   const response = await fetch(u, {
     headers: {
       "User-Agent": "FilelistStream-local-addon/0.1",
@@ -124,7 +124,7 @@ async function torrentMetadata(downloadLink) {
       else trackers.push(toBuffer(tier).toString());
     }
   }
-  return { infoHash, trackers: [...new Set(trackers)].filter(x => /^https?:\\/\\/|^udp:\\/\\//i.test(x)) };
+  return { infoHash, trackers: [...new Set(trackers)].filter(x => /^https?:\/\/|^udp:\/\//i.test(x)) };
 }
 
 app.get("/stream/:type/:id.json", async (req, res) => {
@@ -136,7 +136,7 @@ app.get("/stream/:type/:id.json", async (req, res) => {
     const cached = CACHE.get(cacheKey);
     if (cached && Date.now() - cached.at < CACHE_MS) return res.json({ streams: cached.streams });
 
-    const imdb = /^tt\\d+$/i.test(id) ? id : null;
+    const imdb = /^tt\d+$/i.test(id) ? id : null;
     const rows = imdb
       ? await filelistSearch(imdb, "imdb")
       : await filelistSearch(id, "name");
