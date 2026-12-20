@@ -10,14 +10,30 @@ app.use(express.urlencoded({ extended: false, limit: "16kb" }));
 app.use(express.json({ limit: "16kb" }));
 
 const PORT = Number(process.env.PORT || 7000);
+const HOST = process.env.HOST || "0.0.0.0";
+const ADDON_TOKEN = process.env.ADDON_TOKEN || "";
 const CONFIG_PATH = path.join(__dirname, "config.json");
 const API = "https://filelist.io/api.php";
 const CACHE = new Map();
 const CACHE_MS = 60 * 1000;
 
 function readConfig() {
+  const username = process.env.FILELIST_USERNAME;
+  const passkey = process.env.FILELIST_PASSKEY;
+  if (username && passkey) return { username, passkey };
   try { return JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8")); }
   catch { return null; }
+}
+
+function authorized(req) {
+  const token = String(req.params.token || "");
+  if (!ADDON_TOKEN || token.length !== ADDON_TOKEN.length) return false;
+  return crypto.timingSafeEqual(Buffer.from(token), Buffer.from(ADDON_TOKEN));
+}
+
+function requireAddonToken(req, res, next) {
+  if (!authorized(req)) return res.status(404).json({ streams: [] });
+  next();
 }
 function html(message = "") {
   return `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -38,7 +54,12 @@ function html(message = "") {
 }
 
 app.get("/", (_req, res) => res.redirect("/configure"));
-app.get("/configure", (_req, res) => res.type("html").send(html()));
+app.get("/configure", (_req, res) => {
+  if (process.env.FILELIST_USERNAME && process.env.FILELIST_PASSKEY) {
+    return res.type("html").send("<!doctype html><meta name=\"viewport\" content=\"width=device-width\"><h2>Filelist Stream este configurat.</h2><p>Datele contului sunt încărcate securizat din variabilele private ale serviciului.</p>");
+  }
+  res.type("html").send(html());
+});
 app.post("/save", (req, res) => {
   const username = String(req.body.username || "").trim();
   const passkey = String(req.body.passkey || "").trim();
@@ -49,12 +70,12 @@ app.post("/save", (req, res) => {
   res.type("html").send(html("Datele au fost salvate pe telefon. Poți instala addonul din Stremio."));
 });
 
-app.get("/manifest.json", (_req, res) => {
+app.get("/addon/:token/manifest.json", requireAddonToken, (_req, res) => {
   res.set("Access-Control-Allow-Origin", "*").json({
     id: "local.filelist.stream.android",
     version: "0.1.0",
-    name: "Filelist Stream (local)",
-    description: "Căutare în contul Filelist și surse torrent pentru redare progresivă în Stremio.",
+    name: "Filelist Stream",
+    description: "Căutare privată în contul Filelist și surse torrent pentru Stremio.",
     resources: ["stream"],
     types: ["movie", "series"],
     idPrefixes: ["tt"],
@@ -70,7 +91,7 @@ function sendError(res, code, message) {
 
 async function filelistSearch(query, type, season, episode) {
   const cfg = readConfig();
-  if (!cfg) throw new Error("Configurează mai întâi contul la http://127.0.0.1:7000/configure");
+  if (!cfg) throw new Error("Lipsesc FILELIST_USERNAME și FILELIST_PASSKEY din configurarea privată a serviciului.");
   const url = new URL(API);
   url.searchParams.set("username", cfg.username);
   url.searchParams.set("passkey", cfg.passkey);
@@ -112,6 +133,8 @@ async function torrentMetadata(downloadLink) {
     },
     redirect: "follow"
   });
+  const finalHost = new URL(response.url || u.href).hostname;
+  if (!/(^|\\.)filelist\\.(io|ro)$/i.test(finalHost)) throw new Error("Redirecționare către un domeniu nepermis.");
   if (!response.ok) throw new Error(`Nu am putut obține metadatele torrentului (HTTP ${response.status}).`);
   const bytes = Buffer.from(await response.arrayBuffer());
   if (bytes.length > 5 * 1024 * 1024) throw new Error("Fișierul de metadate este neobișnuit de mare; refuzat.");
@@ -129,7 +152,7 @@ async function torrentMetadata(downloadLink) {
   return { infoHash, trackers: [...new Set(trackers)].filter(x => /^https?:\/\/|^udp:\/\//i.test(x)) };
 }
 
-app.get("/stream/:type/:id.json", async (req, res) => {
+app.get("/addon/:token/stream/:type/:id.json", requireAddonToken, async (req, res) => {
   res.set("Access-Control-Allow-Origin", "*");
   try {
     const { type, id } = req.params;
@@ -171,8 +194,8 @@ app.get("/stream/:type/:id.json", async (req, res) => {
   }
 });
 
-app.listen(PORT, "127.0.0.1", () => {
-  console.log(`Filelist Stream running locally at http://127.0.0.1:${PORT}`);
-  console.log(`Configure: http://127.0.0.1:${PORT}/configure`);
-  console.log("Keep Termux open while using Stremio. Stop with Ctrl+C.");
+app.get("/health", (_req, res) => res.status(200).send("ok"));
+
+app.listen(PORT, HOST, () => {
+  console.log(`Filelist Stream listening on ${HOST}:${PORT}`);
 });
