@@ -1,38 +1,35 @@
-# Filelist Stream — Android local addon (prototype)
+# Filelist Stream — cloud deployment prototype
 
-## Ce face
-- Rulează un mic server Stremio local pe telefon prin Termux.
-- Salvează username/passkey local în `config.json` (permisiuni restrictive).
-- Caută rezultate prin API-ul Filelist și citește metadatele `.torrent` în memorie.
-- Returnează `infoHash` + tracker announce URLs către Stremio. Stremio/engine-ul său face transferul progresiv în timpul redării.
+## What it does
+- Runs the Stremio addon as a public HTTPS web service on Render.
+- Reads Filelist credentials from private environment variables; credentials are not committed to GitHub.
+- Requires a private addon token in the URL so other people cannot use the service with your Filelist account.
+- Searches Filelist through its API, reads torrent metadata in memory, calculates the info hash, and returns tracker sources to Stremio.
+- Stremio's torrent engine performs the peer-to-peer transfer.
 
-## Limitări importante
-- Nu este cloud streaming. Fără un serviciu cloud terț, telefonul trebuie să ruleze Termux cât timp folosești addonul.
-- Redarea torrent implică transfer de date în fundal; nu este streaming HTTP fără torrent și nu garantează zero stocare temporară.
-- Filelist poate schimba API-ul, formatul `download_link`, autentificarea sau politica trackerului. Proiectul este un prototip și trebuie testat cu un torrent pe care ai dreptul să-l accesezi.
-- Nu oferă scraping, ocolirea autentificării, eliminarea DRM sau acces la materiale fără drepturi.
-- Passkey-ul este secret. Nu publica `config.json`, nu trimite passkey-ul nimănui și nu expune serverul pe internet.
+## Deploy on Render
+1. Sign in to Render and choose **New → Blueprint**.
+2. Connect the GitHub repository `bologaalin-png/stremio-tv-romania`.
+3. Render detects the root `render.yaml` and creates the web service.
+4. When prompted, enter these three private environment variables:
+   - `FILELIST_USERNAME`: your Filelist username.
+   - `FILELIST_PASSKEY`: your Filelist passkey.
+   - `ADDON_TOKEN`: a long random hexadecimal token (at least 32 characters). Keep it private; it becomes part of your Stremio addon URL.
+5. Deploy. Wait for the service to become Live.
+6. Your addon manifest URL is:
+   `https://YOUR-SERVICE.onrender.com/addon/YOUR_ADDON_TOKEN/manifest.json`
+   Replace the host with your Render service hostname and the token with the exact value you set in Render. Add this URL in Stremio.
 
-## Instalare pe Android
-1. Instalează Termux din F-Droid: https://f-droid.org/packages/com.termux/
-2. Copiază arhiva în Downloads și dezarhiveaz-o în `$HOME/filelist-stream`.
-3. În Termux:
-   ```sh
-   pkg update -y
-   pkg install nodejs-lts unzip -y
-   cd ~/filelist-stream
-   npm install
-   npm start
-   ```
-4. Deschide Chrome pe telefon și intră la `http://127.0.0.1:7000/configure`.
-5. Introdu username și passkey Filelist. Acestea sunt salvate local.
-6. Încearcă să instalezi manifestul în Stremio:
-   `http://127.0.0.1:7000/manifest.json`
-   Dacă Stremio Android nu acceptă URL-ul local, addonul nu poate fi folosit pe această configurație fără un host HTTPS accesibil; nu expune portul public doar pentru a rezolva problema.
-7. Lasă Termux pornit în timp ce folosești Stremio. Android poate opri procesele în fundal; dezactivează optimizarea bateriei pentru Termux dacă serverul se oprește.
+## Important limitations
+- This is P2P torrent streaming through Stremio, not cloud streaming. Render only hosts the addon API; it does not download, seed, or proxy video files.
+- Stremio may store temporary data while playing torrents.
+- Render's free web service can sleep after inactivity and cold starts can delay addon requests. Check current Render plan limits before relying on it.
+- This prototype has not yet passed a live Filelist authentication test or a Stremio Android playback test.
+- Filelist may change its API, download-link format, authentication, or tracker policy.
+- Use only content you are authorized to access and stream.
 
-## API
-Filelist API documentat: `https://filelist.io/api.php`, acțiune `search-torrents`. Limita raportată public este de 150 solicitări/oră. Acest addon cache-uiește răspunsurile 60 secunde.
-
-## Securitate
-Serverul ascultă exclusiv pe `127.0.0.1`. Nu îl modifica să asculte pe `0.0.0.0`. Fișierul `config.json` conține datele de acces în clar și trebuie păstrat privat.
+## Security
+- Never commit Filelist credentials or the addon token to GitHub.
+- Do not share the manifest URL: it contains the addon token.
+- Rotate the token and Filelist passkey if the URL or credentials are exposed.
+- Cloud configuration disables the public local credential form.
