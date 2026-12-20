@@ -55,12 +55,13 @@ function html(message = "") {
 
 app.get("/", (_req, res) => res.redirect("/configure"));
 app.get("/configure", (_req, res) => {
-  if (process.env.FILELIST_USERNAME && process.env.FILELIST_PASSKEY) {
+  if (process.env.ADDON_TOKEN || process.env.RENDER) {
     return res.type("html").send("<!doctype html><meta name=\"viewport\" content=\"width=device-width\"><h2>Filelist Stream este configurat.</h2><p>Datele contului sunt încărcate securizat din variabilele private ale serviciului.</p>");
   }
   res.type("html").send(html());
 });
 app.post("/save", (req, res) => {
+  if (process.env.ADDON_TOKEN || process.env.RENDER) return res.sendStatus(404);
   const username = String(req.body.username || "").trim();
   const passkey = String(req.body.passkey || "").trim();
   if (!username || !passkey || username.length > 100 || passkey.length > 200) {
