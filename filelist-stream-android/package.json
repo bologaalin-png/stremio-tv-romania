@@ -1,0 +1,14 @@
+{
+  "name": "filelist-stream-android",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Stremio addon for searching a Filelist account and returning authorized torrent stream metadata.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bencode": "^2.0.3",
+    "express": "^4.21.2"
+  }
+}
