@@ -135,7 +135,7 @@ async function torrentMetadata(downloadLink) {
     redirect: "follow"
   });
   const finalHost = new URL(response.url || u.href).hostname;
-  if (!/(^|\\.)filelist\\.(io|ro)$/i.test(finalHost)) throw new Error("Redirecționare către un domeniu nepermis.");
+  if (!/(^|\.)filelist\.(io|ro)$/i.test(finalHost)) throw new Error("Redirecționare către un domeniu nepermis.");
   if (!response.ok) throw new Error(`Nu am putut obține metadatele torrentului (HTTP ${response.status}).`);
   const bytes = Buffer.from(await response.arrayBuffer());
   if (bytes.length > 5 * 1024 * 1024) throw new Error("Fișierul de metadate este neobișnuit de mare; refuzat.");
